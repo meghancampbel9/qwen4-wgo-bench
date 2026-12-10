@@ -1,0 +1,19 @@
+{
+ "contact_sheets": {
+  "qwen4-35b-a3b": {
+   "model": "Qwen/Qwen4-35B-A3B-FP8",
+   "startup_s": 251,
+   "inference_s": 88
+  }
+ },
+ "native_video": {
+  "qwen4-35b-a3b": {
+   "model": "Qwen/Qwen4-35B-A3B-FP8",
+   "gpu": "NVIDIA L40S",
+   "usd_per_gpu_hour": 1.09,
+   "in_flight": 8,
+   "inference_s": 230,
+   "note": "the server also had a LoRA adapter loaded (not used for these requests), so this is if anything slow"
+  }
+ }
+}
