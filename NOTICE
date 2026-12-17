@@ -1,0 +1,14 @@
+This repository's code is licensed under the Apache License, Version 2.0 (LICENSE).
+
+It includes material copied from Refiner by Macrodata (Apache License 2.0),
+https://github.com/macrodata-labs/refiner:
+- the contact-sheet settings (0.5 s frames, 224 px tiles with a timestamp badge, 20 tiles per
+  sheet in 5 columns, JPEG 95, the JPEG 70 retry on a blocked prompt) and
+- the default segmentation prompt (SHEET_PROMPT in wgo_bench.py),
+from src/refiner/robotics/subtask_annotation/segmentation.py and utils.py.
+
+The results, saved model answers and charts (answers/, scores.json, costs.json,
+selfhosted_timing.json, charts/) are licensed under Creative Commons Attribution 4.0 (CC BY 4.0).
+
+WGO-Bench (macrodata/WGO-Bench, CC BY-NC-SA 4.0) is not redistributed here; the scripts download
+it from Hugging Face at run time.

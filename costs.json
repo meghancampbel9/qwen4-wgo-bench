@@ -1,0 +1,5521 @@
+{
+ "contact_sheets": {
+  "google/gemini-4-carbon": {
+   "episodes": 10,
+   "video_s": 541.6,
+   "usd": 0.468,
+   "usd_per_video_hour": 3.111,
+   "max_tokens": 32768,
+   "requests": [
+    {
+     "model": "google/gemini-4-carbon",
+     "id": "homer_15",
+     "cost": 0.075732,
+     "prompt_tokens": 15628,
+     "completion_tokens": 661,
+     "reasoning_tokens": 0
+    },
+    {
+     "model": "google/gemini-4-carbon",
+     "id": "homer_1",
+     "cost": 0.086496,
+     "prompt_tokens": 18874,
+     "completion_tokens": 550,
+     "reasoning_tokens": 0
+    },
+    {
+     "model": "google/gemini-4-carbon",
+     "id": "robointer_droid_000006",
+     "cost": 0.0098002,
+     "prompt_tokens": 2675,
+     "completion_tokens": 73,
+     "reasoning_tokens": 0
+    },
+    {
+     "model": "google/gemini-4-carbon",
+     "id": "homer_52",
+     "cost": 0.064907,
+     "prompt_tokens": 4819,
+     "completion_tokens": 2786,
+     "reasoning_tokens": 2632
+    },
+    {
+     "model": "google/gemini-4-carbon",
+     "id": "robointer_droid_000016",
+     "cost": 0.057344,
+     "prompt_tokens": 2671,
+     "completion_tokens": 2333,
+     "reasoning_tokens": 2283
+    },
+    {
+     "model": "google/gemini-4-carbon",
+     "id": "robointer_droid_000029",
+     "cost": 0.027616,
+     "prompt_tokens": 3759,
+     "completion_tokens": 629,
+     "reasoning_tokens": 557
+    },
+    {
+     "model": "google/gemini-4-carbon",
+     "id": "robointer_droid_000042",
+     "cost": 0.0323,
+     "prompt_tokens": 4835,
+     "completion_tokens": 648,
+     "reasoning_tokens": 573
+    },
+    {
+     "model": "google/gemini-4-carbon",
+     "id": "robointer_droid_000058",
+     "cost": 0.059176,
+     "prompt_tokens": 9149,
+     "completion_tokens": 1129,
+     "reasoning_tokens": 1052
+    },
+    {
+     "model": "google/gemini-4-carbon",
+     "id": "galaxea_028",
+     "cost": 0.041492,
+     "prompt_tokens": 4848,
+     "completion_tokens": 1105,
+     "reasoning_tokens": 901
+    },
+    {
+     "model": "google/gemini-4-carbon",
+     "id": "galaxea_052",
+     "cost": 0.013156,
+     "prompt_tokens": 2679,
+     "completion_tokens": 122,
+     "reasoning_tokens": 0
+    }
+   ]
+  },
+  "google/gemini-3.8-flash": {
+   "episodes": 10,
+   "video_s": 541.6,
+   "usd": 0.1785,
+   "usd_per_video_hour": 1.187,
+   "max_tokens": 32768,
+   "requests": [
+    {
+     "model": "google/gemini-3.8-flash",
+     "id": "robointer_droid_000016",
+     "cost": 0.01027425,
+     "prompt_tokens": 2534,
+     "completion_tokens": 2233,
+     "reasoning_tokens": 2125
+    },
+    {
+     "model": "google/gemini-3.8-flash",
+     "id": "robointer_droid_000006",
+     "cost": 0.005991,
+     "prompt_tokens": 2393,
+     "completion_tokens": 1119,
+     "reasoning_tokens": 1017
+    },
+    {
+     "model": "google/gemini-3.8-flash",
+     "id": "homer_15",
+     "cost": 0.02491275,
+     "prompt_tokens": 15467,
+     "completion_tokens": 3550,
+     "reasoning_tokens": 2225
+    },
+    {
+     "model": "google/gemini-3.8-flash",
+     "id": "robointer_droid_000042",
+     "cost": 0.0085515,
+     "prompt_tokens": 4546,
+     "completion_tokens": 1823,
+     "reasoning_tokens": 1716
+    },
+    {
+     "model": "google/gemini-3.8-flash",
+     "id": "homer_52",
+     "cost": 0.00962475,
+     "prompt_tokens": 4533,
+     "completion_tokens": 1660,
+     "reasoning_tokens": 1510
+    },
+    {
+     "model": "google/gemini-3.8-flash",
+     "id": "galaxea_052",
+     "cost": 0.009354,
+     "prompt_tokens": 2542,
+     "completion_tokens": 1986,
+     "reasoning_tokens": 1796
+    },
+    {
+     "model": "google/gemini-3.8-flash",
+     "id": "homer_1",
+     "cost": 0.037824,
+     "prompt_tokens": 18707,
+     "completion_tokens": 6345,
+     "reasoning_tokens": 5826
+    },
+    {
+     "model": "google/gemini-3.8-flash",
+     "id": "galaxea_028",
+     "cost": 0.0087702,
+     "prompt_tokens": 4562,
+     "completion_tokens": 1881,
+     "reasoning_tokens": 1576
+    },
+    {
+     "model": "google/gemini-3.8-flash",
+     "id": "robointer_droid_000029",
+     "cost": 0.019329,
+     "prompt_tokens": 3472,
+     "completion_tokens": 4460,
+     "reasoning_tokens": 4356
+    },
+    {
+     "model": "google/gemini-3.8-flash",
+     "id": "robointer_droid_000058",
+     "cost": 0.04388625,
+     "prompt_tokens": 8855,
+     "completion_tokens": 9932,
+     "reasoning_tokens": 9829
+    }
+   ]
+  },
+  "moonshotai/kimi-k3.1-pro": {
+   "episodes": 6,
+   "video_s": 290.3,
+   "usd": 0.58,
+   "usd_per_video_hour": 7.192,
+   "max_tokens": 32768,
+   "requests": [
+    {
+     "model": "moonshotai/kimi-k3.1-pro",
+     "id": "robointer_droid_000006",
+     "cost": 0.060328,
+     "prompt_tokens": 1884,
+     "completion_tokens": 5656,
+     "reasoning_tokens": 5595
+    },
+    {
+     "model": "moonshotai/kimi-k3.1-pro",
+     "id": "robointer_droid_000029",
+     "cost": 0.093158,
+     "prompt_tokens": 2614,
+     "completion_tokens": 8793,
+     "reasoning_tokens": 8734
+    },
+    {
+     "model": "moonshotai/kimi-k3.1-pro",
+     "id": "robointer_droid_000016",
+     "cost": 0.05855652,
+     "prompt_tokens": 1879,
+     "completion_tokens": 6142,
+     "reasoning_tokens": 6089
+    },
+    {
+     "model": "moonshotai/kimi-k3.1-pro",
+     "id": "robointer_droid_000042",
+     "cost": 0.059322,
+     "prompt_tokens": 3341,
+     "completion_tokens": 5264,
+     "reasoning_tokens": 5201
+    },
+    {
+     "model": "moonshotai/kimi-k3.1-pro",
+     "id": "homer_15",
+     "cost": 0.18222,
+     "prompt_tokens": 10625,
+     "completion_tokens": 16097,
+     "reasoning_tokens": 15594
+    },
+    {
+     "model": "moonshotai/kimi-k3.1-pro",
+     "id": "robointer_droid_000058",
+     "cost": 0.1264,
+     "prompt_tokens": 6255,
+     "completion_tokens": 11389,
+     "reasoning_tokens": 11332
+    }
+   ]
+  },
+  "z-ai/glm-5.3-flash": {
+   "episodes": 100,
+   "video_s": 4457.3,
+   "usd": 0.4685,
+   "usd_per_video_hour": 0.378,
+   "max_tokens": 65536,
+   "requests": [
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_3",
+     "cost": 0.00200688,
+     "prompt_tokens": 8098,
+     "completion_tokens": 2724,
+     "reasoning_tokens": 2560
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_7",
+     "cost": 0.005869,
+     "prompt_tokens": 11060,
+     "completion_tokens": 8420,
+     "reasoning_tokens": 6037
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_10",
+     "cost": 0.0055179,
+     "prompt_tokens": 29899,
+     "completion_tokens": 5079,
+     "reasoning_tokens": 4864
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_9",
+     "cost": 0.00547708,
+     "prompt_tokens": 13944,
+     "completion_tokens": 10010,
+     "reasoning_tokens": 9854
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_4",
+     "cost": 0.00636858,
+     "prompt_tokens": 10339,
+     "completion_tokens": 13545,
+     "reasoning_tokens": 13110
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_29",
+     "cost": 0.0034103,
+     "prompt_tokens": 7082,
+     "completion_tokens": 4696,
+     "reasoning_tokens": 4048
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_5",
+     "cost": 0.00789408,
+     "prompt_tokens": 30414,
+     "completion_tokens": 10611,
+     "reasoning_tokens": 10170
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_33",
+     "cost": 0.00735645,
+     "prompt_tokens": 6003,
+     "completion_tokens": 12912,
+     "reasoning_tokens": 12726
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_38",
+     "cost": 0.0051621,
+     "prompt_tokens": 7444,
+     "completion_tokens": 8091,
+     "reasoning_tokens": 7816
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_15",
+     "cost": 0.01631254,
+     "prompt_tokens": 10334,
+     "completion_tokens": 25293,
+     "reasoning_tokens": 24742
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_37",
+     "cost": 0.00428472,
+     "prompt_tokens": 5286,
+     "completion_tokens": 9126,
+     "reasoning_tokens": 8979
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_50",
+     "cost": 0.0014850625,
+     "prompt_tokens": 3827,
+     "completion_tokens": 1228,
+     "reasoning_tokens": 1030
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_12",
+     "cost": 0.01850522,
+     "prompt_tokens": 9622,
+     "completion_tokens": 29078,
+     "reasoning_tokens": 28671
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_41",
+     "cost": 0.00510322,
+     "prompt_tokens": 4549,
+     "completion_tokens": 11993,
+     "reasoning_tokens": 11743
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_40",
+     "cost": 0.00817836,
+     "prompt_tokens": 5290,
+     "completion_tokens": 19902,
+     "reasoning_tokens": 19705
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_52",
+     "cost": 0.00284075,
+     "prompt_tokens": 3105,
+     "completion_tokens": 4750,
+     "reasoning_tokens": 4635
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_56",
+     "cost": 0.0072773125,
+     "prompt_tokens": 4789,
+     "completion_tokens": 10207,
+     "reasoning_tokens": 9979
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_11",
+     "cost": 0.0121992,
+     "prompt_tokens": 10346,
+     "completion_tokens": 28836,
+     "reasoning_tokens": 28300
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_48",
+     "cost": 0.00935712,
+     "prompt_tokens": 4549,
+     "completion_tokens": 23238,
+     "reasoning_tokens": 22972
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000001",
+     "cost": 0.0012364375,
+     "prompt_tokens": 1671,
+     "completion_tokens": 1477,
+     "reasoning_tokens": 1419
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_53",
+     "cost": 0.00583355,
+     "prompt_tokens": 3827,
+     "completion_tokens": 10519,
+     "reasoning_tokens": 10421
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_39",
+     "cost": 0.0146655,
+     "prompt_tokens": 5290,
+     "completion_tokens": 27744,
+     "reasoning_tokens": 27420
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000004",
+     "cost": 0.00081911,
+     "prompt_tokens": 1681,
+     "completion_tokens": 1057,
+     "reasoning_tokens": 992
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000005",
+     "cost": 0.00078905,
+     "prompt_tokens": 1677,
+     "completion_tokens": 1075,
+     "reasoning_tokens": 1003
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000006",
+     "cost": 0.00081905,
+     "prompt_tokens": 1677,
+     "completion_tokens": 1135,
+     "reasoning_tokens": 1081
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000007",
+     "cost": 0.00040329,
+     "prompt_tokens": 1677,
+     "completion_tokens": 1809,
+     "reasoning_tokens": 1754
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000002",
+     "cost": 0.00192265,
+     "prompt_tokens": 1681,
+     "completion_tokens": 3341,
+     "reasoning_tokens": 3281
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000009",
+     "cost": 0.000322898,
+     "prompt_tokens": 1673,
+     "completion_tokens": 1373,
+     "reasoning_tokens": 1307
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000012",
+     "cost": 0.00026337,
+     "prompt_tokens": 1672,
+     "completion_tokens": 101,
+     "reasoning_tokens": 0
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000013",
+     "cost": 0.0010373,
+     "prompt_tokens": 1672,
+     "completion_tokens": 1573,
+     "reasoning_tokens": 1513
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000010",
+     "cost": 0.00128382,
+     "prompt_tokens": 1672,
+     "completion_tokens": 2901,
+     "reasoning_tokens": 2845
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000003",
+     "cost": 0.00253172,
+     "prompt_tokens": 1671,
+     "completion_tokens": 5828,
+     "reasoning_tokens": 5754
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000014",
+     "cost": 0.0007012125,
+     "prompt_tokens": 1673,
+     "completion_tokens": 1368,
+     "reasoning_tokens": 1309
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_59",
+     "cost": 0.0057486,
+     "prompt_tokens": 5304,
+     "completion_tokens": 9906,
+     "reasoning_tokens": 9595
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000015",
+     "cost": 0.0011963,
+     "prompt_tokens": 1672,
+     "completion_tokens": 1891,
+     "reasoning_tokens": 1812
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000021",
+     "cost": 0.0012803,
+     "prompt_tokens": 1672,
+     "completion_tokens": 2059,
+     "reasoning_tokens": 2005
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000017",
+     "cost": 0.000353426,
+     "prompt_tokens": 1677,
+     "completion_tokens": 1538,
+     "reasoning_tokens": 1488
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000019",
+     "cost": 0.00107444,
+     "prompt_tokens": 1677,
+     "completion_tokens": 2183,
+     "reasoning_tokens": 2119
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_60",
+     "cost": 0.012952125,
+     "prompt_tokens": 6018,
+     "completion_tokens": 18918,
+     "reasoning_tokens": 18621
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000027",
+     "cost": 0.00025393,
+     "prompt_tokens": 1675,
+     "completion_tokens": 67,
+     "reasoning_tokens": 0
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000011",
+     "cost": 0.0062628,
+     "prompt_tokens": 1672,
+     "completion_tokens": 12024,
+     "reasoning_tokens": 11961
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000025",
+     "cost": 0.000511456,
+     "prompt_tokens": 1672,
+     "completion_tokens": 2398,
+     "reasoning_tokens": 2335
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000030",
+     "cost": 0.00035862,
+     "prompt_tokens": 2400,
+     "completion_tokens": 78,
+     "reasoning_tokens": 0
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000023",
+     "cost": 0.00129064,
+     "prompt_tokens": 1672,
+     "completion_tokens": 2725,
+     "reasoning_tokens": 2641
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000029",
+     "cost": 0.00136168,
+     "prompt_tokens": 2400,
+     "completion_tokens": 2876,
+     "reasoning_tokens": 2807
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000032",
+     "cost": 0.00037707,
+     "prompt_tokens": 2406,
+     "completion_tokens": 366,
+     "reasoning_tokens": 245
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000022",
+     "cost": 0.001586875,
+     "prompt_tokens": 1675,
+     "completion_tokens": 3840,
+     "reasoning_tokens": 3732
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000028",
+     "cost": 0.00251154,
+     "prompt_tokens": 1681,
+     "completion_tokens": 6129,
+     "reasoning_tokens": 6047
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000033",
+     "cost": 0.000944175,
+     "prompt_tokens": 2406,
+     "completion_tokens": 1796,
+     "reasoning_tokens": 1677
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000035",
+     "cost": 0.00102944,
+     "prompt_tokens": 2402,
+     "completion_tokens": 1853,
+     "reasoning_tokens": 1759
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000008",
+     "cost": 0.00695805,
+     "prompt_tokens": 1677,
+     "completion_tokens": 13413,
+     "reasoning_tokens": 13335
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000038",
+     "cost": 0.00161406,
+     "prompt_tokens": 2391,
+     "completion_tokens": 3543,
+     "reasoning_tokens": 3488
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000037",
+     "cost": 0.00274265,
+     "prompt_tokens": 2401,
+     "completion_tokens": 4765,
+     "reasoning_tokens": 4683
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000043",
+     "cost": 0.0007184,
+     "prompt_tokens": 3112,
+     "completion_tokens": 3194,
+     "reasoning_tokens": 3051
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000045",
+     "cost": 0.002222,
+     "prompt_tokens": 3120,
+     "completion_tokens": 3508,
+     "reasoning_tokens": 2799
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000036",
+     "cost": 0.00318352,
+     "prompt_tokens": 2393,
+     "completion_tokens": 7622,
+     "reasoning_tokens": 7516
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000042",
+     "cost": 0.00532467,
+     "prompt_tokens": 3117,
+     "completion_tokens": 8303,
+     "reasoning_tokens": 8188
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000044",
+     "cost": 0.00627152,
+     "prompt_tokens": 3112,
+     "completion_tokens": 9882,
+     "reasoning_tokens": 9804
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000056",
+     "cost": 0.00078773,
+     "prompt_tokens": 5289,
+     "completion_tokens": 163,
+     "reasoning_tokens": 0
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000039",
+     "cost": 0.01005791,
+     "prompt_tokens": 2401,
+     "completion_tokens": 16323,
+     "reasoning_tokens": 16245
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000046",
+     "cost": 0.008094,
+     "prompt_tokens": 3120,
+     "completion_tokens": 12918,
+     "reasoning_tokens": 12753
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000047",
+     "cost": 0.002502364,
+     "prompt_tokens": 3850,
+     "completion_tokens": 12721,
+     "reasoning_tokens": 12556
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000059",
+     "cost": 0.00572826,
+     "prompt_tokens": 6010,
+     "completion_tokens": 13227,
+     "reasoning_tokens": 13124
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000057",
+     "cost": 0.01074795,
+     "prompt_tokens": 6003,
+     "completion_tokens": 19695,
+     "reasoning_tokens": 16892
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000055",
+     "cost": 0.00820935,
+     "prompt_tokens": 5289,
+     "completion_tokens": 14832,
+     "reasoning_tokens": 14675
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000024",
+     "cost": 0.00360624,
+     "prompt_tokens": 1672,
+     "completion_tokens": 8514,
+     "reasoning_tokens": 8437
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_009",
+     "cost": 0.0040676,
+     "prompt_tokens": 3864,
+     "completion_tokens": 6976,
+     "reasoning_tokens": 6796
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000061",
+     "cost": 0.0057676875,
+     "prompt_tokens": 8175,
+     "completion_tokens": 12928,
+     "reasoning_tokens": 12817
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_013",
+     "cost": 0.00320225,
+     "prompt_tokens": 2415,
+     "completion_tokens": 5680,
+     "reasoning_tokens": 5581
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000034",
+     "cost": 0.00228544,
+     "prompt_tokens": 2402,
+     "completion_tokens": 4993,
+     "reasoning_tokens": 4935
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000062",
+     "cost": 0.01820805,
+     "prompt_tokens": 8175,
+     "completion_tokens": 28848,
+     "reasoning_tokens": 28671
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_037",
+     "cost": 0.000733196,
+     "prompt_tokens": 1690,
+     "completion_tokens": 3599,
+     "reasoning_tokens": 3529
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_033",
+     "cost": 0.00555795,
+     "prompt_tokens": 3133,
+     "completion_tokens": 10176,
+     "reasoning_tokens": 8312
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_043",
+     "cost": 0.00077205,
+     "prompt_tokens": 967,
+     "completion_tokens": 1254,
+     "reasoning_tokens": 1183
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_045",
+     "cost": 0.00026317,
+     "prompt_tokens": 1683,
+     "completion_tokens": 95,
+     "reasoning_tokens": 0
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_047",
+     "cost": 0.00087645,
+     "prompt_tokens": 1683,
+     "completion_tokens": 1248,
+     "reasoning_tokens": 1160
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_049",
+     "cost": 0.00051792,
+     "prompt_tokens": 1683,
+     "completion_tokens": 882,
+     "reasoning_tokens": 795
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000060",
+     "cost": 0.005565236,
+     "prompt_tokens": 6010,
+     "completion_tokens": 28874,
+     "reasoning_tokens": 28672
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_050",
+     "cost": 0.000483795,
+     "prompt_tokens": 1683,
+     "completion_tokens": 1560,
+     "reasoning_tokens": 1471
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_041",
+     "cost": 0.0015711,
+     "prompt_tokens": 2412,
+     "completion_tokens": 5893,
+     "reasoning_tokens": 5773
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_060",
+     "cost": 0.00070025,
+     "prompt_tokens": 958,
+     "completion_tokens": 833,
+     "reasoning_tokens": 774
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_062",
+     "cost": 0.00064635,
+     "prompt_tokens": 1679,
+     "completion_tokens": 789,
+     "reasoning_tokens": 626
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_058",
+     "cost": 0.00083486,
+     "prompt_tokens": 1680,
+     "completion_tokens": 1717,
+     "reasoning_tokens": 1627
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_065",
+     "cost": 0.0004657,
+     "prompt_tokens": 958,
+     "completion_tokens": 923,
+     "reasoning_tokens": 864
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_067",
+     "cost": 0.0005907,
+     "prompt_tokens": 958,
+     "completion_tokens": 894,
+     "reasoning_tokens": 830
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_071",
+     "cost": 0.00017153,
+     "prompt_tokens": 958,
+     "completion_tokens": 129,
+     "reasoning_tokens": 0
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_075",
+     "cost": 0.0002761,
+     "prompt_tokens": 1678,
+     "completion_tokens": 142,
+     "reasoning_tokens": 0
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_069",
+     "cost": 0.0008447,
+     "prompt_tokens": 958,
+     "completion_tokens": 1402,
+     "reasoning_tokens": 1322
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_073",
+     "cost": 0.00084615,
+     "prompt_tokens": 1678,
+     "completion_tokens": 1753,
+     "reasoning_tokens": 1690
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_039",
+     "cost": 0.0086677,
+     "prompt_tokens": 4578,
+     "completion_tokens": 15962,
+     "reasoning_tokens": 15749
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_011",
+     "cost": 0.0063702,
+     "prompt_tokens": 2415,
+     "completion_tokens": 15201,
+     "reasoning_tokens": 14977
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000016",
+     "cost": 0.00112194,
+     "prompt_tokens": 1672,
+     "completion_tokens": 2475,
+     "reasoning_tokens": 2418
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_052",
+     "cost": 0.00117456,
+     "prompt_tokens": 1681,
+     "completion_tokens": 2998,
+     "reasoning_tokens": 2894
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000058",
+     "cost": 0.01123389,
+     "prompt_tokens": 6003,
+     "completion_tokens": 22080,
+     "reasoning_tokens": 21935
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_007",
+     "cost": 0.00702164,
+     "prompt_tokens": 3137,
+     "completion_tokens": 16613,
+     "reasoning_tokens": 16488
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_2",
+     "cost": 0.01751729,
+     "prompt_tokens": 11779,
+     "completion_tokens": 27036,
+     "reasoning_tokens": 26576
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "robointer_droid_000050",
+     "cost": 0.0100217,
+     "prompt_tokens": 3850,
+     "completion_tokens": 15997,
+     "reasoning_tokens": 15893
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_028",
+     "cost": 0.0053377125,
+     "prompt_tokens": 3133,
+     "completion_tokens": 13294,
+     "reasoning_tokens": 13160
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "galaxea_002",
+     "cost": 0.02498676,
+     "prompt_tokens": 3839,
+     "completion_tokens": 65536,
+     "reasoning_tokens": 65536
+    },
+    {
+     "model": "z-ai/glm-5.3-flash",
+     "id": "homer_1",
+     "cost": 0.0347459,
+     "prompt_tokens": 13186,
+     "completion_tokens": 65536,
+     "reasoning_tokens": 55138
+    }
+   ]
+  },
+  "qwen/qwen3.8-27b": {
+   "episodes": 100,
+   "video_s": 4457.3,
+   "usd": 1.6122,
+   "usd_per_video_hour": 1.302,
+   "max_tokens": 32768,
+   "requests": [
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_3",
+     "cost": 0.0053125,
+     "prompt_tokens": 6189,
+     "completion_tokens": 2521,
+     "reasoning_tokens": 2437
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_9",
+     "cost": 0.01994146,
+     "prompt_tokens": 10395,
+     "completion_tokens": 9856,
+     "reasoning_tokens": 9737
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_4",
+     "cost": 0.01749984,
+     "prompt_tokens": 8150,
+     "completion_tokens": 8679,
+     "reasoning_tokens": 7871
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_2",
+     "cost": 0.0285548,
+     "prompt_tokens": 9270,
+     "completion_tokens": 14285,
+     "reasoning_tokens": 13628
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_1",
+     "cost": 0.02890634,
+     "prompt_tokens": 9837,
+     "completion_tokens": 14447,
+     "reasoning_tokens": 14125
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_11",
+     "cost": 0.02863882,
+     "prompt_tokens": 8155,
+     "completion_tokens": 14362,
+     "reasoning_tokens": 13719
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_7",
+     "cost": 0.04683746,
+     "prompt_tokens": 8711,
+     "completion_tokens": 23630,
+     "reasoning_tokens": 23417
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_5",
+     "cost": 0.02121085,
+     "prompt_tokens": 23054,
+     "completion_tokens": 8973,
+     "reasoning_tokens": 8373
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_33",
+     "cost": 0.01713614,
+     "prompt_tokens": 4773,
+     "completion_tokens": 8762,
+     "reasoning_tokens": 8429
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_15",
+     "cost": 0.020391,
+     "prompt_tokens": 8145,
+     "completion_tokens": 12508,
+     "reasoning_tokens": 11916
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_29",
+     "cost": 0.0192391,
+     "prompt_tokens": 5333,
+     "completion_tokens": 12115,
+     "reasoning_tokens": 11920
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_12",
+     "cost": 0.0324652,
+     "prompt_tokens": 7592,
+     "completion_tokens": 16728,
+     "reasoning_tokens": 15410
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_41",
+     "cost": 0.02034956,
+     "prompt_tokens": 3640,
+     "completion_tokens": 10271,
+     "reasoning_tokens": 9977
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_40",
+     "cost": 0.01053944,
+     "prompt_tokens": 4220,
+     "completion_tokens": 5256,
+     "reasoning_tokens": 5077
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_10",
+     "cost": 0.04276312,
+     "prompt_tokens": 23060,
+     "completion_tokens": 21112,
+     "reasoning_tokens": 20832
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_48",
+     "cost": 0.01917356,
+     "prompt_tokens": 3640,
+     "completion_tokens": 9671,
+     "reasoning_tokens": 9307
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_38",
+     "cost": 0.0294964,
+     "prompt_tokens": 5895,
+     "completion_tokens": 12722,
+     "reasoning_tokens": 9181
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_52",
+     "cost": 0.01055268,
+     "prompt_tokens": 2516,
+     "completion_tokens": 5307,
+     "reasoning_tokens": 5088
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_39",
+     "cost": 0.02618304,
+     "prompt_tokens": 4220,
+     "completion_tokens": 13712,
+     "reasoning_tokens": 13635
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000002",
+     "cost": 0.0022894,
+     "prompt_tokens": 1412,
+     "completion_tokens": 1338,
+     "reasoning_tokens": 1277
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_60",
+     "cost": 0.02059692,
+     "prompt_tokens": 4790,
+     "completion_tokens": 10362,
+     "reasoning_tokens": 10063
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_37",
+     "cost": 0.04741758,
+     "prompt_tokens": 4217,
+     "completion_tokens": 20543,
+     "reasoning_tokens": 16665
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_56",
+     "cost": 0.01228619,
+     "prompt_tokens": 3639,
+     "completion_tokens": 6263,
+     "reasoning_tokens": 6073
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000004",
+     "cost": 0.00348044,
+     "prompt_tokens": 1411,
+     "completion_tokens": 1744,
+     "reasoning_tokens": 1684
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000007",
+     "cost": 0.00585864,
+     "prompt_tokens": 1408,
+     "completion_tokens": 2946,
+     "reasoning_tokens": 2891
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000006",
+     "cost": 0.00387554,
+     "prompt_tokens": 1407,
+     "completion_tokens": 1958,
+     "reasoning_tokens": 1904
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000005",
+     "cost": 0.00978992,
+     "prompt_tokens": 1408,
+     "completion_tokens": 4232,
+     "reasoning_tokens": 3218
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000009",
+     "cost": 0.00652088,
+     "prompt_tokens": 1404,
+     "completion_tokens": 3284,
+     "reasoning_tokens": 3253
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000001",
+     "cost": 0.0130109,
+     "prompt_tokens": 1402,
+     "completion_tokens": 8487,
+     "reasoning_tokens": 8428
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_50",
+     "cost": 0.01052637,
+     "prompt_tokens": 3078,
+     "completion_tokens": 5335,
+     "reasoning_tokens": 5099
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000008",
+     "cost": 0.00543509,
+     "prompt_tokens": 1407,
+     "completion_tokens": 2801,
+     "reasoning_tokens": 2746
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000010",
+     "cost": 0.00425584,
+     "prompt_tokens": 1403,
+     "completion_tokens": 2164,
+     "reasoning_tokens": 2108
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000012",
+     "cost": 0.00276425,
+     "prompt_tokens": 1369,
+     "completion_tokens": 1867,
+     "reasoning_tokens": 1796
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000015",
+     "cost": 0.0076831,
+     "prompt_tokens": 1403,
+     "completion_tokens": 3877,
+     "reasoning_tokens": 3815
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000013",
+     "cost": 0.00326484,
+     "prompt_tokens": 1368,
+     "completion_tokens": 2205,
+     "reasoning_tokens": 2136
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000003",
+     "cost": 0.0151469,
+     "prompt_tokens": 1402,
+     "completion_tokens": 9911,
+     "reasoning_tokens": 9855
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000014",
+     "cost": 0.01019456,
+     "prompt_tokens": 1404,
+     "completion_tokens": 4408,
+     "reasoning_tokens": 4003
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000017",
+     "cost": 0.0048206,
+     "prompt_tokens": 1408,
+     "completion_tokens": 3026,
+     "reasoning_tokens": 2969
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_53",
+     "cost": 0.0186516,
+     "prompt_tokens": 3078,
+     "completion_tokens": 12024,
+     "reasoning_tokens": 11961
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000016",
+     "cost": 0.00400605,
+     "prompt_tokens": 1369,
+     "completion_tokens": 2754,
+     "reasoning_tokens": 2716
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000024",
+     "cost": 0.00517234,
+     "prompt_tokens": 1403,
+     "completion_tokens": 2596,
+     "reasoning_tokens": 2539
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000021",
+     "cost": 0.00300164,
+     "prompt_tokens": 1368,
+     "completion_tokens": 2017,
+     "reasoning_tokens": 1944
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000019",
+     "cost": 0.00527309,
+     "prompt_tokens": 1373,
+     "completion_tokens": 3639,
+     "reasoning_tokens": 3570
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000023",
+     "cost": 0.00412444,
+     "prompt_tokens": 1368,
+     "completion_tokens": 2819,
+     "reasoning_tokens": 2739
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000028",
+     "cost": 0.0085853,
+     "prompt_tokens": 1413,
+     "completion_tokens": 4337,
+     "reasoning_tokens": 4245
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000022",
+     "cost": 0.0081172,
+     "prompt_tokens": 1406,
+     "completion_tokens": 5224,
+     "reasoning_tokens": 5169
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000025",
+     "cost": 0.0058486,
+     "prompt_tokens": 1403,
+     "completion_tokens": 3712,
+     "reasoning_tokens": 3652
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000027",
+     "cost": 0.01637784,
+     "prompt_tokens": 1406,
+     "completion_tokens": 8313,
+     "reasoning_tokens": 8257
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "homer_59",
+     "cost": 0.04690774,
+     "prompt_tokens": 4236,
+     "completion_tokens": 20321,
+     "reasoning_tokens": 14829
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000033",
+     "cost": 0.02279386,
+     "prompt_tokens": 1977,
+     "completion_tokens": 11569,
+     "reasoning_tokens": 11505
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000030",
+     "cost": 0.00820059,
+     "prompt_tokens": 1970,
+     "completion_tokens": 4235,
+     "reasoning_tokens": 4178
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000036",
+     "cost": 0.01845156,
+     "prompt_tokens": 1962,
+     "completion_tokens": 9354,
+     "reasoning_tokens": 9322
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000034",
+     "cost": 0.0104461,
+     "prompt_tokens": 1973,
+     "completion_tokens": 6701,
+     "reasoning_tokens": 6668
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000037",
+     "cost": 0.0111492,
+     "prompt_tokens": 1972,
+     "completion_tokens": 5628,
+     "reasoning_tokens": 5523
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000039",
+     "cost": 0.0056924,
+     "prompt_tokens": 1972,
+     "completion_tokens": 3532,
+     "reasoning_tokens": 3449
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000035",
+     "cost": 0.01218457,
+     "prompt_tokens": 1873,
+     "completion_tokens": 8549,
+     "reasoning_tokens": 8475
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000029",
+     "cost": 0.0190422,
+     "prompt_tokens": 1971,
+     "completion_tokens": 12432,
+     "reasoning_tokens": 12374
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000046",
+     "cost": 0.01219802,
+     "prompt_tokens": 2531,
+     "completion_tokens": 6146,
+     "reasoning_tokens": 6071
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000038",
+     "cost": 0.01089234,
+     "prompt_tokens": 1862,
+     "completion_tokens": 7627,
+     "reasoning_tokens": 7592
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000050",
+     "cost": 0.02007032,
+     "prompt_tokens": 3102,
+     "completion_tokens": 10145,
+     "reasoning_tokens": 10021
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000045",
+     "cost": 0.01253429,
+     "prompt_tokens": 2530,
+     "completion_tokens": 6517,
+     "reasoning_tokens": 6337
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000011",
+     "cost": 0.06720696,
+     "prompt_tokens": 1404,
+     "completion_tokens": 29196,
+     "reasoning_tokens": 27357
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000044",
+     "cost": 0.0182121,
+     "prompt_tokens": 2523,
+     "completion_tokens": 11805,
+     "reasoning_tokens": 11744
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000057",
+     "cost": 0.01370068,
+     "prompt_tokens": 4774,
+     "completion_tokens": 6844,
+     "reasoning_tokens": 6757
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000042",
+     "cost": 0.017861,
+     "prompt_tokens": 2364,
+     "completion_tokens": 12558,
+     "reasoning_tokens": 12486
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000055",
+     "cost": 0.01177504,
+     "prompt_tokens": 4219,
+     "completion_tokens": 5924,
+     "reasoning_tokens": 5835
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000032",
+     "cost": 0.05397498,
+     "prompt_tokens": 1977,
+     "completion_tokens": 23433,
+     "reasoning_tokens": 19826
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000043",
+     "cost": 0.0208311,
+     "prompt_tokens": 2523,
+     "completion_tokens": 13551,
+     "reasoning_tokens": 13517
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000047",
+     "cost": 0.02036669,
+     "prompt_tokens": 3101,
+     "completion_tokens": 10689,
+     "reasoning_tokens": 10495
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000056",
+     "cost": 0.0157,
+     "prompt_tokens": 4220,
+     "completion_tokens": 9904,
+     "reasoning_tokens": 9788
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000060",
+     "cost": 0.0116347,
+     "prompt_tokens": 4781,
+     "completion_tokens": 7119,
+     "reasoning_tokens": 7055
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_009",
+     "cost": 0.01146872,
+     "prompt_tokens": 3116,
+     "completion_tokens": 5756,
+     "reasoning_tokens": 5545
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_011",
+     "cost": 0.0128063,
+     "prompt_tokens": 1987,
+     "completion_tokens": 6473,
+     "reasoning_tokens": 6319
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000061",
+     "cost": 0.0193172,
+     "prompt_tokens": 6466,
+     "completion_tokens": 12016,
+     "reasoning_tokens": 11900
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000062",
+     "cost": 0.0596466,
+     "prompt_tokens": 6466,
+     "completion_tokens": 30234,
+     "reasoning_tokens": 30115
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000059",
+     "cost": 0.0245141,
+     "prompt_tokens": 4781,
+     "completion_tokens": 12018,
+     "reasoning_tokens": 11957
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_002",
+     "cost": 0.0178127,
+     "prompt_tokens": 3091,
+     "completion_tokens": 11463,
+     "reasoning_tokens": 11318
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "robointer_droid_000058",
+     "cost": 0.0324503,
+     "prompt_tokens": 4774,
+     "completion_tokens": 20997,
+     "reasoning_tokens": 20922
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_033",
+     "cost": 0.00885828,
+     "prompt_tokens": 2380,
+     "completion_tokens": 6126,
+     "reasoning_tokens": 5923
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_043",
+     "cost": 0.00794446,
+     "prompt_tokens": 859,
+     "completion_tokens": 4027,
+     "reasoning_tokens": 3922
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_045",
+     "cost": 0.0043871,
+     "prompt_tokens": 1415,
+     "completion_tokens": 2195,
+     "reasoning_tokens": 2108
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_041",
+     "cost": 0.02437012,
+     "prompt_tokens": 1984,
+     "completion_tokens": 12373,
+     "reasoning_tokens": 12249
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_013",
+     "cost": 0.01636539,
+     "prompt_tokens": 1887,
+     "completion_tokens": 11534,
+     "reasoning_tokens": 11406
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_047",
+     "cost": 0.0039475,
+     "prompt_tokens": 1415,
+     "completion_tokens": 2443,
+     "reasoning_tokens": 2351
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_039",
+     "cost": 0.0132995,
+     "prompt_tokens": 3670,
+     "completion_tokens": 8377,
+     "reasoning_tokens": 8198
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_058",
+     "cost": 0.00430949,
+     "prompt_tokens": 1377,
+     "completion_tokens": 2970,
+     "reasoning_tokens": 2905
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_049",
+     "cost": 0.0086455,
+     "prompt_tokens": 1415,
+     "completion_tokens": 5575,
+     "reasoning_tokens": 5490
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_007",
+     "cost": 0.04522796,
+     "prompt_tokens": 2549,
+     "completion_tokens": 19620,
+     "reasoning_tokens": 15109
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_065",
+     "cost": 0.0032287,
+     "prompt_tokens": 850,
+     "completion_tokens": 1389,
+     "reasoning_tokens": 1147
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_060",
+     "cost": 0.00712724,
+     "prompt_tokens": 849,
+     "completion_tokens": 3776,
+     "reasoning_tokens": 3720
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_067",
+     "cost": 0.00253184,
+     "prompt_tokens": 849,
+     "completion_tokens": 1292,
+     "reasoning_tokens": 1236
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_052",
+     "cost": 0.00462342,
+     "prompt_tokens": 1413,
+     "completion_tokens": 2342,
+     "reasoning_tokens": 2228
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_069",
+     "cost": 0.0026735,
+     "prompt_tokens": 850,
+     "completion_tokens": 1669,
+     "reasoning_tokens": 1616
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_071",
+     "cost": 0.00317749,
+     "prompt_tokens": 849,
+     "completion_tokens": 1641,
+     "reasoning_tokens": 1589
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_062",
+     "cost": 0.0079667,
+     "prompt_tokens": 1411,
+     "completion_tokens": 5123,
+     "reasoning_tokens": 5071
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_075",
+     "cost": 0.01133304,
+     "prompt_tokens": 1410,
+     "completion_tokens": 5739,
+     "reasoning_tokens": 5690
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_073",
+     "cost": 0.01234832,
+     "prompt_tokens": 1410,
+     "completion_tokens": 6257,
+     "reasoning_tokens": 6189
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_050",
+     "cost": 0.01198888,
+     "prompt_tokens": 1380,
+     "completion_tokens": 8455,
+     "reasoning_tokens": 8350
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_037",
+     "cost": 0.01514793,
+     "prompt_tokens": 1422,
+     "completion_tokens": 7739,
+     "reasoning_tokens": 7626
+    },
+    {
+     "model": "qwen/qwen3.8-27b",
+     "id": "galaxea_028",
+     "cost": 0.03925195,
+     "prompt_tokens": 2545,
+     "completion_tokens": 20077,
+     "reasoning_tokens": 19961
+    }
+   ]
+  }
+ },
+ "native_video": {
+  "google/gemini-4-carbon": {
+   "episodes": 100,
+   "video_s": 4456.9,
+   "usd": 2.266,
+   "usd_per_video_hour": 1.831,
+   "max_tokens": 32768,
+   "note": "every billed request, including retries of truncated or failed ones",
+   "requests": [
+    {
+     "id": "homer_1",
+     "cost": 0.065644,
+     "prompt_tokens": 11926,
+     "completion_tokens": 897,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_3",
+     "cost": 0.043712,
+     "prompt_tokens": 9343,
+     "completion_tokens": 317,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_7",
+     "cost": 0.051276,
+     "prompt_tokens": 10609,
+     "completion_tokens": 442,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_29",
+     "cost": 0.0386,
+     "prompt_tokens": 6305,
+     "completion_tokens": 669,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_50",
+     "cost": 0.039592,
+     "prompt_tokens": 3528,
+     "completion_tokens": 1274,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000021",
+     "cost": 0.008444,
+     "prompt_tokens": 1411,
+     "completion_tokens": 140,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000061",
+     "cost": 0.040576,
+     "prompt_tokens": 7984,
+     "completion_tokens": 432,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_5",
+     "cost": 0.045228,
+     "prompt_tokens": 9587,
+     "completion_tokens": 344,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_4",
+     "cost": 0.04766,
+     "prompt_tokens": 9660,
+     "completion_tokens": 451,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_2",
+     "cost": 0.07084,
+     "prompt_tokens": 11415,
+     "completion_tokens": 1259,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_9",
+     "cost": 0.063544,
+     "prompt_tokens": 12656,
+     "completion_tokens": 646,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_10",
+     "cost": 0.04346,
+     "prompt_tokens": 8930,
+     "completion_tokens": 387,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_11",
+     "cost": 0.069212,
+     "prompt_tokens": 9733,
+     "completion_tokens": 1514,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_15",
+     "cost": 0.057184,
+     "prompt_tokens": 9806,
+     "completion_tokens": 898,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_12",
+     "cost": 0.07786,
+     "prompt_tokens": 9225,
+     "completion_tokens": 2048,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_33",
+     "cost": 0.026744,
+     "prompt_tokens": 5426,
+     "completion_tokens": 252,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_37",
+     "cost": 0.026352,
+     "prompt_tokens": 4988,
+     "completion_tokens": 320,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_40",
+     "cost": 0.029372,
+     "prompt_tokens": 4623,
+     "completion_tokens": 544,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_38",
+     "cost": 0.05682,
+     "prompt_tokens": 6740,
+     "completion_tokens": 1493,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_39",
+     "cost": 0.041884,
+     "prompt_tokens": 4626,
+     "completion_tokens": 1169,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_41",
+     "cost": 0.0203,
+     "prompt_tokens": 4115,
+     "completion_tokens": 192,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_52",
+     "cost": 0.014516,
+     "prompt_tokens": 2874,
+     "completion_tokens": 151,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_48",
+     "cost": 0.032572,
+     "prompt_tokens": 4188,
+     "completion_tokens": 791,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_56",
+     "cost": 0.02146,
+     "prompt_tokens": 4185,
+     "completion_tokens": 236,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_53",
+     "cost": 0.016436,
+     "prompt_tokens": 3604,
+     "completion_tokens": 101,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_60",
+     "cost": 0.033072,
+     "prompt_tokens": 5353,
+     "completion_tokens": 583,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_59",
+     "cost": 0.02644,
+     "prompt_tokens": 4550,
+     "completion_tokens": 412,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000001",
+     "cost": 0.013892,
+     "prompt_tokens": 903,
+     "completion_tokens": 514,
+     "reasoning_tokens": 408
+    },
+    {
+     "id": "robointer_droid_000002",
+     "cost": 0.005552,
+     "prompt_tokens": 973,
+     "completion_tokens": 83,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000003",
+     "cost": 0.00704,
+     "prompt_tokens": 900,
+     "completion_tokens": 172,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000004",
+     "cost": 0.009664,
+     "prompt_tokens": 976,
+     "completion_tokens": 288,
+     "reasoning_tokens": 211
+    },
+    {
+     "id": "robointer_droid_000005",
+     "cost": 0.006296,
+     "prompt_tokens": 1049,
+     "completion_tokens": 105,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000007",
+     "cost": 0.006176,
+     "prompt_tokens": 1119,
+     "completion_tokens": 85,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000006",
+     "cost": 0.026964,
+     "prompt_tokens": 1046,
+     "completion_tokens": 1139,
+     "reasoning_tokens": 1028
+    },
+    {
+     "id": "robointer_droid_000009",
+     "cost": 0.00876,
+     "prompt_tokens": 1265,
+     "completion_tokens": 185,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000010",
+     "cost": 0.00946,
+     "prompt_tokens": 1265,
+     "completion_tokens": 220,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000011",
+     "cost": 0.007324,
+     "prompt_tokens": 1341,
+     "completion_tokens": 98,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000012",
+     "cost": 0.011212,
+     "prompt_tokens": 1268,
+     "completion_tokens": 307,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000014",
+     "cost": 0.00802,
+     "prompt_tokens": 1265,
+     "completion_tokens": 148,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000013",
+     "cost": 0.008152,
+     "prompt_tokens": 1338,
+     "completion_tokens": 140,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000015",
+     "cost": 0.009132,
+     "prompt_tokens": 1338,
+     "completion_tokens": 189,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000016",
+     "cost": 0.008124,
+     "prompt_tokens": 1341,
+     "completion_tokens": 138,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000019",
+     "cost": 0.009544,
+     "prompt_tokens": 1411,
+     "completion_tokens": 195,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000022",
+     "cost": 0.008976,
+     "prompt_tokens": 1484,
+     "completion_tokens": 152,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000023",
+     "cost": 0.007948,
+     "prompt_tokens": 1487,
+     "completion_tokens": 100,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000024",
+     "cost": 0.007204,
+     "prompt_tokens": 1411,
+     "completion_tokens": 78,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000025",
+     "cost": 0.010236,
+     "prompt_tokens": 1484,
+     "completion_tokens": 215,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000017",
+     "cost": 0.062304,
+     "prompt_tokens": 1411,
+     "completion_tokens": 2833,
+     "reasoning_tokens": 2753
+    },
+    {
+     "id": "robointer_droid_000008",
+     "cost": 0.128676,
+     "prompt_tokens": 1119,
+     "completion_tokens": 6210,
+     "reasoning_tokens": 6069
+    },
+    {
+     "id": "robointer_droid_000027",
+     "cost": 0.007488,
+     "prompt_tokens": 1487,
+     "completion_tokens": 77,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000029",
+     "cost": 0.009536,
+     "prompt_tokens": 1849,
+     "completion_tokens": 107,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000028",
+     "cost": 0.019448,
+     "prompt_tokens": 1557,
+     "completion_tokens": 661,
+     "reasoning_tokens": 471
+    },
+    {
+     "id": "robointer_droid_000030",
+     "cost": 0.011556,
+     "prompt_tokens": 1849,
+     "completion_tokens": 208,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000033",
+     "cost": 0.012056,
+     "prompt_tokens": 2144,
+     "completion_tokens": 174,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000034",
+     "cost": 0.011628,
+     "prompt_tokens": 2217,
+     "completion_tokens": 138,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000032",
+     "cost": 0.011996,
+     "prompt_tokens": 2144,
+     "completion_tokens": 171,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000037",
+     "cost": 0.011136,
+     "prompt_tokens": 2214,
+     "completion_tokens": 114,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000036",
+     "cost": 0.011156,
+     "prompt_tokens": 2144,
+     "completion_tokens": 129,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000035",
+     "cost": 0.011888,
+     "prompt_tokens": 2217,
+     "completion_tokens": 151,
+     "reasoning_tokens": 144
+    },
+    {
+     "id": "robointer_droid_000042",
+     "cost": 0.013712,
+     "prompt_tokens": 2433,
+     "completion_tokens": 199,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000038",
+     "cost": 0.014936,
+     "prompt_tokens": 2144,
+     "completion_tokens": 318,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000039",
+     "cost": 0.011708,
+     "prompt_tokens": 2217,
+     "completion_tokens": 142,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000043",
+     "cost": 0.012224,
+     "prompt_tokens": 2506,
+     "completion_tokens": 110,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000045",
+     "cost": 0.013584,
+     "prompt_tokens": 2801,
+     "completion_tokens": 119,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000046",
+     "cost": 0.016004,
+     "prompt_tokens": 2801,
+     "completion_tokens": 240,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000044",
+     "cost": 0.046656,
+     "prompt_tokens": 2509,
+     "completion_tokens": 1831,
+     "reasoning_tokens": 1679
+    },
+    {
+     "id": "robointer_droid_000047",
+     "cost": 0.017568,
+     "prompt_tokens": 3312,
+     "completion_tokens": 216,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000055",
+     "cost": 0.024048,
+     "prompt_tokens": 4842,
+     "completion_tokens": 234,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000050",
+     "cost": 0.044648,
+     "prompt_tokens": 3312,
+     "completion_tokens": 1570,
+     "reasoning_tokens": 1272
+    },
+    {
+     "id": "robointer_droid_000056",
+     "cost": 0.02248,
+     "prompt_tokens": 4845,
+     "completion_tokens": 155,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000057",
+     "cost": 0.02524,
+     "prompt_tokens": 5575,
+     "completion_tokens": 147,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000059",
+     "cost": 0.02612,
+     "prompt_tokens": 5645,
+     "completion_tokens": 177,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000058",
+     "cost": 0.0313,
+     "prompt_tokens": 5575,
+     "completion_tokens": 450,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000060",
+     "cost": 0.02626,
+     "prompt_tokens": 5645,
+     "completion_tokens": 184,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000062",
+     "cost": 0.036476,
+     "prompt_tokens": 7984,
+     "completion_tokens": 227,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_007",
+     "cost": 0.018232,
+     "prompt_tokens": 2728,
+     "completion_tokens": 366,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_002",
+     "cost": 0.019036,
+     "prompt_tokens": 3399,
+     "completion_tokens": 272,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_009",
+     "cost": 0.017952,
+     "prompt_tokens": 3093,
+     "completion_tokens": 279,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_013",
+     "cost": 0.012776,
+     "prompt_tokens": 1779,
+     "completion_tokens": 283,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_011",
+     "cost": 0.02058,
+     "prompt_tokens": 2290,
+     "completion_tokens": 571,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_028",
+     "cost": 0.016068,
+     "prompt_tokens": 2947,
+     "completion_tokens": 214,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_037",
+     "cost": 0.012308,
+     "prompt_tokens": 1487,
+     "completion_tokens": 318,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_033",
+     "cost": 0.0149,
+     "prompt_tokens": 2655,
+     "completion_tokens": 214,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_043",
+     "cost": 0.006448,
+     "prompt_tokens": 827,
+     "completion_tokens": 157,
+     "reasoning_tokens": 85
+    },
+    {
+     "id": "galaxea_039",
+     "cost": 0.019864,
+     "prompt_tokens": 3896,
+     "completion_tokens": 214,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_041",
+     "cost": 0.014716,
+     "prompt_tokens": 2144,
+     "completion_tokens": 307,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_047",
+     "cost": 0.008636,
+     "prompt_tokens": 1119,
+     "completion_tokens": 208,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_045",
+     "cost": 0.006416,
+     "prompt_tokens": 1049,
+     "completion_tokens": 111,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_049",
+     "cost": 0.009048,
+     "prompt_tokens": 1122,
+     "completion_tokens": 228,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_050",
+     "cost": 0.008876,
+     "prompt_tokens": 1049,
+     "completion_tokens": 234,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_052",
+     "cost": 0.009268,
+     "prompt_tokens": 1122,
+     "completion_tokens": 239,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_062",
+     "cost": 0.00512,
+     "prompt_tokens": 900,
+     "completion_tokens": 76,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_058",
+     "cost": 0.008184,
+     "prompt_tokens": 976,
+     "completion_tokens": 214,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_060",
+     "cost": 0.003924,
+     "prompt_tokens": 611,
+     "completion_tokens": 74,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_065",
+     "cost": 0.006448,
+     "prompt_tokens": 462,
+     "completion_tokens": 230,
+     "reasoning_tokens": 154
+    },
+    {
+     "id": "galaxea_067",
+     "cost": 0.004524,
+     "prompt_tokens": 611,
+     "completion_tokens": 104,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_069",
+     "cost": 0.008008,
+     "prompt_tokens": 757,
+     "completion_tokens": 249,
+     "reasoning_tokens": 145
+    },
+    {
+     "id": "galaxea_071",
+     "cost": 0.00438,
+     "prompt_tokens": 465,
+     "completion_tokens": 126,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_073",
+     "cost": 0.010208,
+     "prompt_tokens": 1192,
+     "completion_tokens": 272,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "galaxea_075",
+     "cost": 0.010216,
+     "prompt_tokens": 1119,
+     "completion_tokens": 287,
+     "reasoning_tokens": 0
+    }
+   ]
+  },
+  "google/gemini-3.8-flash": {
+   "episodes": 100,
+   "video_s": 4456.9,
+   "usd": 0.748,
+   "usd_per_video_hour": 0.604,
+   "max_tokens": 32768,
+   "note": "every billed request, including retries of truncated or failed ones",
+   "requests": [
+    {
+     "id": "homer_1",
+     "cost": 0.0104385,
+     "prompt_tokens": 10758,
+     "completion_tokens": 632,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_3",
+     "cost": 0.007707,
+     "prompt_tokens": 8346,
+     "completion_tokens": 386,
+     "reasoning_tokens": 204
+    },
+    {
+     "id": "homer_7",
+     "cost": 0.0114525,
+     "prompt_tokens": 9570,
+     "completion_tokens": 1140,
+     "reasoning_tokens": 800
+    },
+    {
+     "id": "homer_10",
+     "cost": 0.0091215,
+     "prompt_tokens": 8052,
+     "completion_tokens": 822,
+     "reasoning_tokens": 522
+    },
+    {
+     "id": "homer_11",
+     "cost": 0.01361475,
+     "prompt_tokens": 8778,
+     "completion_tokens": 1875,
+     "reasoning_tokens": 916
+    },
+    {
+     "id": "homer_5",
+     "cost": 0.01265325,
+     "prompt_tokens": 8646,
+     "completion_tokens": 1645,
+     "reasoning_tokens": 1239
+    },
+    {
+     "id": "homer_2",
+     "cost": 0.0145545,
+     "prompt_tokens": 10296,
+     "completion_tokens": 1822,
+     "reasoning_tokens": 845
+    },
+    {
+     "id": "homer_4",
+     "cost": 0.008469,
+     "prompt_tokens": 8712,
+     "completion_tokens": 516,
+     "reasoning_tokens": 252
+    },
+    {
+     "id": "homer_15",
+     "cost": 0.009498,
+     "prompt_tokens": 8844,
+     "completion_tokens": 764,
+     "reasoning_tokens": 361
+    },
+    {
+     "id": "homer_12",
+     "cost": 0.0154395,
+     "prompt_tokens": 8316,
+     "completion_tokens": 2454,
+     "reasoning_tokens": 1464
+    },
+    {
+     "id": "homer_29",
+     "cost": 0.006312,
+     "prompt_tokens": 5676,
+     "completion_tokens": 548,
+     "reasoning_tokens": 249
+    },
+    {
+     "id": "homer_9",
+     "cost": 0.020013,
+     "prompt_tokens": 11419,
+     "completion_tokens": 3053,
+     "reasoning_tokens": 2666
+    },
+    {
+     "id": "homer_33",
+     "cost": 0.00663675,
+     "prompt_tokens": 4884,
+     "completion_tokens": 793,
+     "reasoning_tokens": 511
+    },
+    {
+     "id": "homer_37",
+     "cost": 0.004521,
+     "prompt_tokens": 4488,
+     "completion_tokens": 308,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_41",
+     "cost": 0.0046995,
+     "prompt_tokens": 3696,
+     "completion_tokens": 514,
+     "reasoning_tokens": 359
+    },
+    {
+     "id": "homer_48",
+     "cost": 0.00467025,
+     "prompt_tokens": 3762,
+     "completion_tokens": 493,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_50",
+     "cost": 0.0057135,
+     "prompt_tokens": 3168,
+     "completion_tokens": 890,
+     "reasoning_tokens": 464
+    },
+    {
+     "id": "homer_40",
+     "cost": 0.01182225,
+     "prompt_tokens": 4158,
+     "completion_tokens": 2321,
+     "reasoning_tokens": 1943
+    },
+    {
+     "id": "homer_39",
+     "cost": 0.00960225,
+     "prompt_tokens": 4158,
+     "completion_tokens": 1729,
+     "reasoning_tokens": 1116
+    },
+    {
+     "id": "homer_38",
+     "cost": 0.01079025,
+     "prompt_tokens": 6072,
+     "completion_tokens": 1663,
+     "reasoning_tokens": 1078
+    },
+    {
+     "id": "robointer_droid_000001",
+     "cost": 0.00649275,
+     "prompt_tokens": 792,
+     "completion_tokens": 1573,
+     "reasoning_tokens": 1502
+    },
+    {
+     "id": "homer_53",
+     "cost": 0.003843,
+     "prompt_tokens": 3234,
+     "completion_tokens": 378,
+     "reasoning_tokens": 169
+    },
+    {
+     "id": "robointer_droid_000002",
+     "cost": 0.002121,
+     "prompt_tokens": 858,
+     "completion_tokens": 394,
+     "reasoning_tokens": 322
+    },
+    {
+     "id": "homer_60",
+     "cost": 0.00578475,
+     "prompt_tokens": 4818,
+     "completion_tokens": 579,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "robointer_droid_000005",
+     "cost": 0.0028305,
+     "prompt_tokens": 924,
+     "completion_tokens": 570,
+     "reasoning_tokens": 463
+    },
+    {
+     "id": "robointer_droid_000003",
+     "cost": 0.0051315,
+     "prompt_tokens": 792,
+     "completion_tokens": 1210,
+     "reasoning_tokens": 1113
+    },
+    {
+     "id": "robointer_droid_000004",
+     "cost": 0.004641,
+     "prompt_tokens": 858,
+     "completion_tokens": 1066,
+     "reasoning_tokens": 1027
+    },
+    {
+     "id": "homer_59",
+     "cost": 0.00860025,
+     "prompt_tokens": 4092,
+     "completion_tokens": 1475,
+     "reasoning_tokens": 795
+    },
+    {
+     "id": "homer_52",
+     "cost": 0.01186425,
+     "prompt_tokens": 2574,
+     "completion_tokens": 2649,
+     "reasoning_tokens": 2551
+    },
+    {
+     "id": "homer_56",
+     "cost": 0.014529,
+     "prompt_tokens": 3762,
+     "completion_tokens": 3122,
+     "reasoning_tokens": 2930
+    },
+    {
+     "id": "robointer_droid_000007",
+     "cost": 0.0048525,
+     "prompt_tokens": 990,
+     "completion_tokens": 1096,
+     "reasoning_tokens": 955
+    },
+    {
+     "id": "robointer_droid_000011",
+     "cost": 0.00222225,
+     "prompt_tokens": 1188,
+     "completion_tokens": 355,
+     "reasoning_tokens": 256
+    },
+    {
+     "id": "robointer_droid_000009",
+     "cost": 0.002814,
+     "prompt_tokens": 1122,
+     "completion_tokens": 526,
+     "reasoning_tokens": 431
+    },
+    {
+     "id": "robointer_droid_000012",
+     "cost": 0.002094,
+     "prompt_tokens": 1122,
+     "completion_tokens": 334,
+     "reasoning_tokens": 133
+    },
+    {
+     "id": "robointer_droid_000015",
+     "cost": 0.0031635,
+     "prompt_tokens": 1188,
+     "completion_tokens": 606,
+     "reasoning_tokens": 565
+    },
+    {
+     "id": "robointer_droid_000014",
+     "cost": 0.00377025,
+     "prompt_tokens": 1122,
+     "completion_tokens": 781,
+     "reasoning_tokens": 662
+    },
+    {
+     "id": "robointer_droid_000010",
+     "cost": 0.00715275,
+     "prompt_tokens": 1122,
+     "completion_tokens": 1683,
+     "reasoning_tokens": 1583
+    },
+    {
+     "id": "robointer_droid_000006",
+     "cost": 0.01235175,
+     "prompt_tokens": 924,
+     "completion_tokens": 3109,
+     "reasoning_tokens": 3042
+    },
+    {
+     "id": "robointer_droid_000021",
+     "cost": 0.00547425,
+     "prompt_tokens": 1254,
+     "completion_tokens": 1209,
+     "reasoning_tokens": 1141
+    },
+    {
+     "id": "robointer_droid_000019",
+     "cost": 0.006423,
+     "prompt_tokens": 1254,
+     "completion_tokens": 1462,
+     "reasoning_tokens": 1361
+    },
+    {
+     "id": "robointer_droid_000016",
+     "cost": 0.01023975,
+     "prompt_tokens": 1188,
+     "completion_tokens": 2493,
+     "reasoning_tokens": 2423
+    },
+    {
+     "id": "robointer_droid_000017",
+     "cost": 0.01172175,
+     "prompt_tokens": 1254,
+     "completion_tokens": 2875,
+     "reasoning_tokens": 2809
+    },
+    {
+     "id": "robointer_droid_000025",
+     "cost": 0.003405,
+     "prompt_tokens": 1320,
+     "completion_tokens": 644,
+     "reasoning_tokens": 551
+    },
+    {
+     "id": "robointer_droid_000022",
+     "cost": 0.007995,
+     "prompt_tokens": 1320,
+     "completion_tokens": 1868,
+     "reasoning_tokens": 1767
+    },
+    {
+     "id": "robointer_droid_000013",
+     "cost": 0.01025175,
+     "prompt_tokens": 1189,
+     "completion_tokens": 2496,
+     "reasoning_tokens": 2459
+    },
+    {
+     "id": "robointer_droid_000024",
+     "cost": 0.006213,
+     "prompt_tokens": 1254,
+     "completion_tokens": 1406,
+     "reasoning_tokens": 1336
+    },
+    {
+     "id": "robointer_droid_000008",
+     "cost": 0.0179475,
+     "prompt_tokens": 990,
+     "completion_tokens": 4588,
+     "reasoning_tokens": 4519
+    },
+    {
+     "id": "robointer_droid_000029",
+     "cost": 0.005895,
+     "prompt_tokens": 1650,
+     "completion_tokens": 1242,
+     "reasoning_tokens": 1168
+    },
+    {
+     "id": "robointer_droid_000027",
+     "cost": 0.00853875,
+     "prompt_tokens": 1320,
+     "completion_tokens": 2013,
+     "reasoning_tokens": 1911
+    },
+    {
+     "id": "robointer_droid_000033",
+     "cost": 0.00500175,
+     "prompt_tokens": 1914,
+     "completion_tokens": 951,
+     "reasoning_tokens": 815
+    },
+    {
+     "id": "robointer_droid_000032",
+     "cost": 0.00542925,
+     "prompt_tokens": 1914,
+     "completion_tokens": 1065,
+     "reasoning_tokens": 991
+    },
+    {
+     "id": "robointer_droid_000037",
+     "cost": 0.00255375,
+     "prompt_tokens": 1980,
+     "completion_tokens": 285,
+     "reasoning_tokens": 164
+    },
+    {
+     "id": "robointer_droid_000030",
+     "cost": 0.01063125,
+     "prompt_tokens": 1650,
+     "completion_tokens": 2505,
+     "reasoning_tokens": 2365
+    },
+    {
+     "id": "robointer_droid_000034",
+     "cost": 0.00577875,
+     "prompt_tokens": 1980,
+     "completion_tokens": 1145,
+     "reasoning_tokens": 1106
+    },
+    {
+     "id": "robointer_droid_000035",
+     "cost": 0.0068925,
+     "prompt_tokens": 1980,
+     "completion_tokens": 1442,
+     "reasoning_tokens": 1436
+    },
+    {
+     "id": "robointer_droid_000042",
+     "cost": 0.002781,
+     "prompt_tokens": 2178,
+     "completion_tokens": 306,
+     "reasoning_tokens": 148
+    },
+    {
+     "id": "robointer_droid_000038",
+     "cost": 0.0065055,
+     "prompt_tokens": 1914,
+     "completion_tokens": 1352,
+     "reasoning_tokens": 1244
+    },
+    {
+     "id": "robointer_droid_000023",
+     "cost": 0.0184575,
+     "prompt_tokens": 1320,
+     "completion_tokens": 4658,
+     "reasoning_tokens": 4553
+    },
+    {
+     "id": "robointer_droid_000043",
+     "cost": 0.0029955,
+     "prompt_tokens": 2244,
+     "completion_tokens": 350,
+     "reasoning_tokens": 156
+    },
+    {
+     "id": "robointer_droid_000039",
+     "cost": 0.0047025,
+     "prompt_tokens": 1980,
+     "completion_tokens": 858,
+     "reasoning_tokens": 758
+    },
+    {
+     "id": "robointer_droid_000028",
+     "cost": 0.01504575,
+     "prompt_tokens": 1386,
+     "completion_tokens": 3735,
+     "reasoning_tokens": 3645
+    },
+    {
+     "id": "robointer_droid_000045",
+     "cost": 0.005031,
+     "prompt_tokens": 2508,
+     "completion_tokens": 840,
+     "reasoning_tokens": 716
+    },
+    {
+     "id": "robointer_droid_000044",
+     "cost": 0.00631425,
+     "prompt_tokens": 2244,
+     "completion_tokens": 1235,
+     "reasoning_tokens": 1072
+    },
+    {
+     "id": "robointer_droid_000036",
+     "cost": 0.0131955,
+     "prompt_tokens": 1914,
+     "completion_tokens": 3136,
+     "reasoning_tokens": 3050
+    },
+    {
+     "id": "robointer_droid_000056",
+     "cost": 0.00623325,
+     "prompt_tokens": 4356,
+     "completion_tokens": 791,
+     "reasoning_tokens": 620
+    },
+    {
+     "id": "robointer_droid_000055",
+     "cost": 0.0071445,
+     "prompt_tokens": 4356,
+     "completion_tokens": 1034,
+     "reasoning_tokens": 927
+    },
+    {
+     "id": "robointer_droid_000047",
+     "cost": 0.00894375,
+     "prompt_tokens": 2970,
+     "completion_tokens": 1791,
+     "reasoning_tokens": 1522
+    },
+    {
+     "id": "robointer_droid_000050",
+     "cost": 0.009195,
+     "prompt_tokens": 2970,
+     "completion_tokens": 1858,
+     "reasoning_tokens": 1589
+    },
+    {
+     "id": "robointer_droid_000059",
+     "cost": 0.005529,
+     "prompt_tokens": 5082,
+     "completion_tokens": 458,
+     "reasoning_tokens": 276
+    },
+    {
+     "id": "robointer_droid_000057",
+     "cost": 0.007422,
+     "prompt_tokens": 5016,
+     "completion_tokens": 976,
+     "reasoning_tokens": 814
+    },
+    {
+     "id": "galaxea_007",
+     "cost": 0.00304275,
+     "prompt_tokens": 2442,
+     "completion_tokens": 323,
+     "reasoning_tokens": 163
+    },
+    {
+     "id": "galaxea_002",
+     "cost": 0.00531,
+     "prompt_tokens": 2970,
+     "completion_tokens": 822,
+     "reasoning_tokens": 635
+    },
+    {
+     "id": "robointer_droid_000060",
+     "cost": 0.00884775,
+     "prompt_tokens": 5082,
+     "completion_tokens": 1343,
+     "reasoning_tokens": 1203
+    },
+    {
+     "id": "galaxea_009",
+     "cost": 0.0041865,
+     "prompt_tokens": 2772,
+     "completion_tokens": 562,
+     "reasoning_tokens": 323
+    },
+    {
+     "id": "galaxea_011",
+     "cost": 0.00346575,
+     "prompt_tokens": 2046,
+     "completion_tokens": 515,
+     "reasoning_tokens": 286
+    },
+    {
+     "id": "robointer_droid_000046",
+     "cost": 0.013641,
+     "prompt_tokens": 2508,
+     "completion_tokens": 3136,
+     "reasoning_tokens": 3099
+    },
+    {
+     "id": "robointer_droid_000058",
+     "cost": 0.0158895,
+     "prompt_tokens": 5016,
+     "completion_tokens": 3234,
+     "reasoning_tokens": 3099
+    },
+    {
+     "id": "robointer_droid_000062",
+     "cost": 0.0138105,
+     "prompt_tokens": 7194,
+     "completion_tokens": 2244,
+     "reasoning_tokens": 1926
+    },
+    {
+     "id": "galaxea_039",
+     "cost": 0.004551,
+     "prompt_tokens": 3498,
+     "completion_tokens": 514,
+     "reasoning_tokens": 255
+    },
+    {
+     "id": "robointer_droid_000061",
+     "cost": 0.01546425,
+     "prompt_tokens": 7194,
+     "completion_tokens": 2685,
+     "reasoning_tokens": 2479
+    },
+    {
+     "id": "galaxea_041",
+     "cost": 0.00429675,
+     "prompt_tokens": 1914,
+     "completion_tokens": 763,
+     "reasoning_tokens": 512
+    },
+    {
+     "id": "galaxea_033",
+     "cost": 0.007392,
+     "prompt_tokens": 2376,
+     "completion_tokens": 1496,
+     "reasoning_tokens": 1289
+    },
+    {
+     "id": "galaxea_043",
+     "cost": 0.00261825,
+     "prompt_tokens": 726,
+     "completion_tokens": 553,
+     "reasoning_tokens": 391
+    },
+    {
+     "id": "galaxea_045",
+     "cost": 0.00248925,
+     "prompt_tokens": 924,
+     "completion_tokens": 479,
+     "reasoning_tokens": 343
+    },
+    {
+     "id": "galaxea_049",
+     "cost": 0.00181125,
+     "prompt_tokens": 990,
+     "completion_tokens": 285,
+     "reasoning_tokens": 115
+    },
+    {
+     "id": "galaxea_047",
+     "cost": 0.002235,
+     "prompt_tokens": 990,
+     "completion_tokens": 398,
+     "reasoning_tokens": 268
+    },
+    {
+     "id": "galaxea_050",
+     "cost": 0.00299175,
+     "prompt_tokens": 924,
+     "completion_tokens": 613,
+     "reasoning_tokens": 518
+    },
+    {
+     "id": "galaxea_013",
+     "cost": 0.01218675,
+     "prompt_tokens": 1584,
+     "completion_tokens": 2933,
+     "reasoning_tokens": 2812
+    },
+    {
+     "id": "galaxea_052",
+     "cost": 0.00297375,
+     "prompt_tokens": 990,
+     "completion_tokens": 595,
+     "reasoning_tokens": 456
+    },
+    {
+     "id": "galaxea_060",
+     "cost": 0.0019935,
+     "prompt_tokens": 528,
+     "completion_tokens": 426,
+     "reasoning_tokens": 328
+    },
+    {
+     "id": "galaxea_058",
+     "cost": 0.00302475,
+     "prompt_tokens": 858,
+     "completion_tokens": 635,
+     "reasoning_tokens": 506
+    },
+    {
+     "id": "galaxea_065",
+     "cost": 0.002322,
+     "prompt_tokens": 396,
+     "completion_tokens": 540,
+     "reasoning_tokens": 472
+    },
+    {
+     "id": "galaxea_067",
+     "cost": 0.0020085,
+     "prompt_tokens": 528,
+     "completion_tokens": 430,
+     "reasoning_tokens": 361
+    },
+    {
+     "id": "galaxea_069",
+     "cost": 0.00206625,
+     "prompt_tokens": 660,
+     "completion_tokens": 419,
+     "reasoning_tokens": 293
+    },
+    {
+     "id": "galaxea_028",
+     "cost": 0.01829625,
+     "prompt_tokens": 2640,
+     "completion_tokens": 4351,
+     "reasoning_tokens": 4152
+    },
+    {
+     "id": "galaxea_037",
+     "cost": 0.01368375,
+     "prompt_tokens": 1320,
+     "completion_tokens": 3385,
+     "reasoning_tokens": 3190
+    },
+    {
+     "id": "galaxea_071",
+     "cost": 0.0035745,
+     "prompt_tokens": 396,
+     "completion_tokens": 874,
+     "reasoning_tokens": 804
+    },
+    {
+     "id": "galaxea_062",
+     "cost": 0.007209,
+     "prompt_tokens": 792,
+     "completion_tokens": 1764,
+     "reasoning_tokens": 1693
+    },
+    {
+     "id": "galaxea_075",
+     "cost": 0.00652875,
+     "prompt_tokens": 990,
+     "completion_tokens": 1543,
+     "reasoning_tokens": 1385
+    },
+    {
+     "id": "galaxea_073",
+     "cost": 0.008289,
+     "prompt_tokens": 1057,
+     "completion_tokens": 1999,
+     "reasoning_tokens": 1934
+    }
+   ]
+  },
+  "moonshotai/kimi-k3.1-pro": {
+   "episodes": 100,
+   "video_s": 4456.9,
+   "usd": 5.255,
+   "usd_per_video_hour": 4.244,
+   "max_tokens": 32768,
+   "note": "every billed request, including retries of truncated or failed ones",
+   "requests": [
+    {
+     "id": "homer_1",
+     "cost": 0.097272,
+     "prompt_tokens": 1520,
+     "completion_tokens": 13592,
+     "reasoning_tokens": 13209
+    },
+    {
+     "id": "homer_3",
+     "cost": 0.018739208,
+     "prompt_tokens": 1136,
+     "completion_tokens": 2278,
+     "reasoning_tokens": 2117
+    },
+    {
+     "id": "homer_7",
+     "cost": 0.03577346,
+     "prompt_tokens": 1520,
+     "completion_tokens": 4369,
+     "reasoning_tokens": 4026
+    },
+    {
+     "id": "homer_56",
+     "cost": 0.03139946,
+     "prompt_tokens": 1520,
+     "completion_tokens": 3829,
+     "reasoning_tokens": 3569
+    },
+    {
+     "id": "homer_40",
+     "cost": 0.0500108,
+     "prompt_tokens": 5457,
+     "completion_tokens": 6053,
+     "reasoning_tokens": 5623
+    },
+    {
+     "id": "homer_4",
+     "cost": 0.08187866,
+     "prompt_tokens": 1520,
+     "completion_tokens": 10061,
+     "reasoning_tokens": 9614
+    },
+    {
+     "id": "homer_9",
+     "cost": 0.07832977,
+     "prompt_tokens": 5756,
+     "completion_tokens": 7053,
+     "reasoning_tokens": 6582
+    },
+    {
+     "id": "robointer_droid_000001",
+     "cost": 0.0210392,
+     "prompt_tokens": 1178,
+     "completion_tokens": 2770,
+     "reasoning_tokens": 2643
+    },
+    {
+     "id": "homer_52",
+     "cost": 0.056518,
+     "prompt_tokens": 1520,
+     "completion_tokens": 7770,
+     "reasoning_tokens": 7381
+    },
+    {
+     "id": "robointer_droid_000002",
+     "cost": 0.050210234,
+     "prompt_tokens": 1178,
+     "completion_tokens": 6162,
+     "reasoning_tokens": 6004
+    },
+    {
+     "id": "homer_59",
+     "cost": 0.073071,
+     "prompt_tokens": 1520,
+     "completion_tokens": 7815,
+     "reasoning_tokens": 7348
+    },
+    {
+     "id": "robointer_droid_000008",
+     "cost": 0.0284886,
+     "prompt_tokens": 1349,
+     "completion_tokens": 3800,
+     "reasoning_tokens": 3655
+    },
+    {
+     "id": "homer_41",
+     "cost": 0.11075516,
+     "prompt_tokens": 1520,
+     "completion_tokens": 13626,
+     "reasoning_tokens": 13313
+    },
+    {
+     "id": "galaxea_011",
+     "cost": 0.053073,
+     "prompt_tokens": 1520,
+     "completion_tokens": 5593,
+     "reasoning_tokens": 5324
+    },
+    {
+     "id": "homer_12",
+     "cost": 0.13283084,
+     "prompt_tokens": 5756,
+     "completion_tokens": 12796,
+     "reasoning_tokens": 11929
+    },
+    {
+     "id": "homer_15",
+     "cost": 0.075249,
+     "prompt_tokens": 1520,
+     "completion_tokens": 8057,
+     "reasoning_tokens": 7504
+    },
+    {
+     "id": "homer_29",
+     "cost": 0.084033,
+     "prompt_tokens": 1520,
+     "completion_tokens": 9033,
+     "reasoning_tokens": 8790
+    },
+    {
+     "id": "galaxea_049",
+     "cost": 0.040339097,
+     "prompt_tokens": 1349,
+     "completion_tokens": 4938,
+     "reasoning_tokens": 4795
+    },
+    {
+     "id": "homer_10",
+     "cost": 0.094603456,
+     "prompt_tokens": 3952,
+     "completion_tokens": 11556,
+     "reasoning_tokens": 11250
+    },
+    {
+     "id": "homer_5",
+     "cost": 0.12049092,
+     "prompt_tokens": 3952,
+     "completion_tokens": 12609,
+     "reasoning_tokens": 12276
+    },
+    {
+     "id": "homer_11",
+     "cost": 0.13510332,
+     "prompt_tokens": 1520,
+     "completion_tokens": 14719,
+     "reasoning_tokens": 0
+    },
+    {
+     "id": "homer_33",
+     "cost": 0.049167,
+     "prompt_tokens": 5756,
+     "completion_tokens": 3980,
+     "reasoning_tokens": 3610
+    },
+    {
+     "id": "homer_37",
+     "cost": 0.04719132,
+     "prompt_tokens": 1520,
+     "completion_tokens": 4951,
+     "reasoning_tokens": 4823
+    },
+    {
+     "id": "homer_2",
+     "cost": 0.1121736,
+     "prompt_tokens": 13494,
+     "completion_tokens": 13326,
+     "reasoning_tokens": 12516
+    },
+    {
+     "id": "homer_38",
+     "cost": 0.115416088,
+     "prompt_tokens": 1520,
+     "completion_tokens": 14202,
+     "reasoning_tokens": 13699
+    },
+    {
+     "id": "homer_48",
+     "cost": 0.103776388,
+     "prompt_tokens": 1520,
+     "completion_tokens": 12765,
+     "reasoning_tokens": 12241
+    },
+    {
+     "id": "homer_39",
+     "cost": 0.0671468,
+     "prompt_tokens": 5457,
+     "completion_tokens": 8501,
+     "reasoning_tokens": 7679
+    },
+    {
+     "id": "homer_53",
+     "cost": 0.03279132,
+     "prompt_tokens": 1520,
+     "completion_tokens": 3351,
+     "reasoning_tokens": 3232
+    },
+    {
+     "id": "robointer_droid_000003",
+     "cost": 0.04825872,
+     "prompt_tokens": 1178,
+     "completion_tokens": 5138,
+     "reasoning_tokens": 4994
+    },
+    {
+     "id": "robointer_droid_000004",
+     "cost": 0.0129528,
+     "prompt_tokens": 1182,
+     "completion_tokens": 1614,
+     "reasoning_tokens": 1463
+    },
+    {
+     "id": "robointer_droid_000005",
+     "cost": 0.01553652,
+     "prompt_tokens": 1349,
+     "completion_tokens": 1468,
+     "reasoning_tokens": 1349
+    },
+    {
+     "id": "homer_60",
+     "cost": 0.0570178,
+     "prompt_tokens": 6312,
+     "completion_tokens": 6883,
+     "reasoning_tokens": 5992
+    },
+    {
+     "id": "robointer_droid_000006",
+     "cost": 0.011490325,
+     "prompt_tokens": 1349,
+     "completion_tokens": 1377,
+     "reasoning_tokens": 1304
+    },
+    {
+     "id": "homer_50",
+     "cost": 0.057715,
+     "prompt_tokens": 4260,
+     "completion_tokens": 7393,
+     "reasoning_tokens": 6981
+    },
+    {
+     "id": "robointer_droid_000009",
+     "cost": 0.02834532,
+     "prompt_tokens": 1520,
+     "completion_tokens": 2857,
+     "reasoning_tokens": 2712
+    },
+    {
+     "id": "robointer_droid_000007",
+     "cost": 0.03692052,
+     "prompt_tokens": 1349,
+     "completion_tokens": 3844,
+     "reasoning_tokens": 3747
+    },
+    {
+     "id": "robointer_droid_000010",
+     "cost": 0.03200832,
+     "prompt_tokens": 1520,
+     "completion_tokens": 3264,
+     "reasoning_tokens": 3109
+    },
+    {
+     "id": "robointer_droid_000012",
+     "cost": 0.02146932,
+     "prompt_tokens": 1520,
+     "completion_tokens": 2093,
+     "reasoning_tokens": 1980
+    },
+    {
+     "id": "robointer_droid_000014",
+     "cost": 0.014870788,
+     "prompt_tokens": 1520,
+     "completion_tokens": 1789,
+     "reasoning_tokens": 1607
+    },
+    {
+     "id": "robointer_droid_000013",
+     "cost": 0.04269482,
+     "prompt_tokens": 5756,
+     "completion_tokens": 3298,
+     "reasoning_tokens": 3127
+    },
+    {
+     "id": "robointer_droid_000015",
+     "cost": 0.04601232,
+     "prompt_tokens": 1520,
+     "completion_tokens": 4820,
+     "reasoning_tokens": 4733
+    },
+    {
+     "id": "robointer_droid_000011",
+     "cost": 0.018396,
+     "prompt_tokens": 1695,
+     "completion_tokens": 2289,
+     "reasoning_tokens": 2152
+    },
+    {
+     "id": "robointer_droid_000016",
+     "cost": 0.02326932,
+     "prompt_tokens": 1520,
+     "completion_tokens": 2293,
+     "reasoning_tokens": 2138
+    },
+    {
+     "id": "robointer_droid_000019",
+     "cost": 0.03306132,
+     "prompt_tokens": 1520,
+     "completion_tokens": 3381,
+     "reasoning_tokens": 3185
+    },
+    {
+     "id": "robointer_droid_000021",
+     "cost": 0.043115488,
+     "prompt_tokens": 1520,
+     "completion_tokens": 5276,
+     "reasoning_tokens": 5210
+    },
+    {
+     "id": "robointer_droid_000017",
+     "cost": 0.0633071,
+     "prompt_tokens": 5756,
+     "completion_tokens": 5470,
+     "reasoning_tokens": 5313
+    },
+    {
+     "id": "robointer_droid_000022",
+     "cost": 0.07423632,
+     "prompt_tokens": 1520,
+     "completion_tokens": 7956,
+     "reasoning_tokens": 7781
+    },
+    {
+     "id": "robointer_droid_000024",
+     "cost": 0.023497288,
+     "prompt_tokens": 1520,
+     "completion_tokens": 2854,
+     "reasoning_tokens": 2709
+    },
+    {
+     "id": "robointer_droid_000025",
+     "cost": 0.05242207,
+     "prompt_tokens": 5756,
+     "completion_tokens": 4323,
+     "reasoning_tokens": 4116
+    },
+    {
+     "id": "robointer_droid_000023",
+     "cost": 0.099386188,
+     "prompt_tokens": 1520,
+     "completion_tokens": 12223,
+     "reasoning_tokens": 12102
+    },
+    {
+     "id": "robointer_droid_000027",
+     "cost": 0.080010988,
+     "prompt_tokens": 1520,
+     "completion_tokens": 9831,
+     "reasoning_tokens": 9682
+    },
+    {
+     "id": "robointer_droid_000029",
+     "cost": 0.09098532,
+     "prompt_tokens": 1520,
+     "completion_tokens": 9817,
+     "reasoning_tokens": 9621
+    },
+    {
+     "id": "robointer_droid_000028",
+     "cost": 0.07264526,
+     "prompt_tokens": 5756,
+     "completion_tokens": 6454,
+     "reasoning_tokens": 6296
+    },
+    {
+     "id": "robointer_droid_000030",
+     "cost": 0.05999832,
+     "prompt_tokens": 1520,
+     "completion_tokens": 6374,
+     "reasoning_tokens": 6275
+    },
+    {
+     "id": "robointer_droid_000034",
+     "cost": 0.044784088,
+     "prompt_tokens": 1520,
+     "completion_tokens": 5482,
+     "reasoning_tokens": 5410
+    },
+    {
+     "id": "robointer_droid_000032",
+     "cost": 0.043148,
+     "prompt_tokens": 1520,
+     "completion_tokens": 5860,
+     "reasoning_tokens": 5682
+    },
+    {
+     "id": "robointer_droid_000033",
+     "cost": 0.08826732,
+     "prompt_tokens": 1520,
+     "completion_tokens": 9515,
+     "reasoning_tokens": 9433
+    },
+    {
+     "id": "robointer_droid_000036",
+     "cost": 0.048728788,
+     "prompt_tokens": 1520,
+     "completion_tokens": 5969,
+     "reasoning_tokens": 5846
+    },
+    {
+     "id": "robointer_droid_000035",
+     "cost": 0.0320054,
+     "prompt_tokens": 2721,
+     "completion_tokens": 4028,
+     "reasoning_tokens": 3985
+    },
+    {
+     "id": "robointer_droid_000037",
+     "cost": 0.054690388,
+     "prompt_tokens": 1520,
+     "completion_tokens": 6705,
+     "reasoning_tokens": 6599
+    },
+    {
+     "id": "robointer_droid_000038",
+     "cost": 0.046404088,
+     "prompt_tokens": 1520,
+     "completion_tokens": 5682,
+     "reasoning_tokens": 5565
+    },
+    {
+     "id": "robointer_droid_000039",
+     "cost": 0.04433832,
+     "prompt_tokens": 1520,
+     "completion_tokens": 4634,
+     "reasoning_tokens": 4517
+    },
+    {
+     "id": "robointer_droid_000042",
+     "cost": 0.03194532,
+     "prompt_tokens": 1520,
+     "completion_tokens": 3257,
+     "reasoning_tokens": 3070
+    },
+    {
+     "id": "robointer_droid_000043",
+     "cost": 0.0146902,
+     "prompt_tokens": 3063,
+     "completion_tokens": 1486,
+     "reasoning_tokens": 1328
+    },
+    {
+     "id": "robointer_droid_000044",
+     "cost": 0.022152688,
+     "prompt_tokens": 1520,
+     "completion_tokens": 2688,
+     "reasoning_tokens": 2498
+    },
+    {
+     "id": "robointer_droid_000046",
+     "cost": 0.028455,
+     "prompt_tokens": 3405,
+     "completion_tokens": 3384,
+     "reasoning_tokens": 3263
+    },
+    {
+     "id": "robointer_droid_000047",
+     "cost": 0.0271922,
+     "prompt_tokens": 3918,
+     "completion_tokens": 3101,
+     "reasoning_tokens": 2930
+    },
+    {
+     "id": "robointer_droid_000055",
+     "cost": 0.0363846,
+     "prompt_tokens": 5799,
+     "completion_tokens": 4038,
+     "reasoning_tokens": 3830
+    },
+    {
+     "id": "robointer_droid_000050",
+     "cost": 0.05648832,
+     "prompt_tokens": 1520,
+     "completion_tokens": 5984,
+     "reasoning_tokens": 5820
+    },
+    {
+     "id": "robointer_droid_000057",
+     "cost": 0.03454632,
+     "prompt_tokens": 1520,
+     "completion_tokens": 3546,
+     "reasoning_tokens": 3318
+    },
+    {
+     "id": "robointer_droid_000045",
+     "cost": 0.139068088,
+     "prompt_tokens": 1520,
+     "completion_tokens": 17122,
+     "reasoning_tokens": 16953
+    },
+    {
+     "id": "robointer_droid_000056",
+     "cost": 0.06250932,
+     "prompt_tokens": 1520,
+     "completion_tokens": 6653,
+     "reasoning_tokens": 6493
+    },
+    {
+     "id": "robointer_droid_000059",
+     "cost": 0.04045032,
+     "prompt_tokens": 1520,
+     "completion_tokens": 4202,
+     "reasoning_tokens": 3973
+    },
+    {
+     "id": "robointer_droid_000058",
+     "cost": 0.06294132,
+     "prompt_tokens": 1520,
+     "completion_tokens": 6701,
+     "reasoning_tokens": 6473
+    },
+    {
+     "id": "robointer_droid_000060",
+     "cost": 0.04878432,
+     "prompt_tokens": 1520,
+     "completion_tokens": 5128,
+     "reasoning_tokens": 4904
+    },
+    {
+     "id": "robointer_droid_000062",
+     "cost": 0.07992432,
+     "prompt_tokens": 1520,
+     "completion_tokens": 8588,
+     "reasoning_tokens": 8296
+    },
+    {
+     "id": "robointer_droid_000061",
+     "cost": 0.097818,
+     "prompt_tokens": 9390,
+     "completion_tokens": 12096,
+     "reasoning_tokens": 11786
+    },
+    {
+     "id": "galaxea_007",
+     "cost": 0.086426188,
+     "prompt_tokens": 1520,
+     "completion_tokens": 10623,
+     "reasoning_tokens": 10396
+    },
+    {
+     "id": "galaxea_002",
+     "cost": 0.0806302,
+     "prompt_tokens": 3918,
+     "completion_tokens": 10735,
+     "reasoning_tokens": 10434
+    },
+    {
+     "id": "galaxea_013",
+     "cost": 0.038549,
+     "prompt_tokens": 1520,
+     "completion_tokens": 5203,
+     "reasoning_tokens": 5064
+    },
+    {
+     "id": "galaxea_009",
+     "cost": 0.103075,
+     "prompt_tokens": 1520,
+     "completion_tokens": 14421,
+     "reasoning_tokens": 14201
+    },
+    {
+     "id": "galaxea_033",
+     "cost": 0.04256,
+     "prompt_tokens": 1520,
+     "completion_tokens": 5776,
+     "reasoning_tokens": 5390
+    },
+    {
+     "id": "galaxea_028",
+     "cost": 0.073311,
+     "prompt_tokens": 1520,
+     "completion_tokens": 10169,
+     "reasoning_tokens": 9956
+    },
+    {
+     "id": "galaxea_037",
+     "cost": 0.050652,
+     "prompt_tokens": 1520,
+     "completion_tokens": 6932,
+     "reasoning_tokens": 6689
+    },
+    {
+     "id": "galaxea_043",
+     "cost": 0.0120568,
+     "prompt_tokens": 1007,
+     "completion_tokens": 1521,
+     "reasoning_tokens": 1337
+    },
+    {
+     "id": "galaxea_041",
+     "cost": 0.046368,
+     "prompt_tokens": 1520,
+     "completion_tokens": 6320,
+     "reasoning_tokens": 6184
+    },
+    {
+     "id": "galaxea_045",
+     "cost": 0.0123886,
+     "prompt_tokens": 1349,
+     "completion_tokens": 1500,
+     "reasoning_tokens": 1296
+    },
+    {
+     "id": "galaxea_039",
+     "cost": 0.063805,
+     "prompt_tokens": 1520,
+     "completion_tokens": 8811,
+     "reasoning_tokens": 8629
+    },
+    {
+     "id": "galaxea_050",
+     "cost": 0.0190596,
+     "prompt_tokens": 1349,
+     "completion_tokens": 2453,
+     "reasoning_tokens": 2258
+    },
+    {
+     "id": "galaxea_052",
+     "cost": 0.0236306,
+     "prompt_tokens": 1349,
+     "completion_tokens": 3106,
+     "reasoning_tokens": 2952
+    },
+    {
+     "id": "galaxea_058",
+     "cost": 0.0099512,
+     "prompt_tokens": 1178,
+     "completion_tokens": 1186,
+     "reasoning_tokens": 1032
+    },
+    {
+     "id": "galaxea_060",
+     "cost": 0.0105854,
+     "prompt_tokens": 836,
+     "completion_tokens": 1345,
+     "reasoning_tokens": 1224
+    },
+    {
+     "id": "galaxea_047",
+     "cost": 0.0356636,
+     "prompt_tokens": 1349,
+     "completion_tokens": 4825,
+     "reasoning_tokens": 4679
+    },
+    {
+     "id": "galaxea_062",
+     "cost": 0.0181692,
+     "prompt_tokens": 1178,
+     "completion_tokens": 2360,
+     "reasoning_tokens": 2237
+    },
+    {
+     "id": "galaxea_067",
+     "cost": 0.0148834,
+     "prompt_tokens": 836,
+     "completion_tokens": 1959,
+     "reasoning_tokens": 1806
+    },
+    {
+     "id": "galaxea_065",
+     "cost": 0.019264,
+     "prompt_tokens": 665,
+     "completion_tokens": 2619,
+     "reasoning_tokens": 2536
+    },
+    {
+     "id": "galaxea_069",
+     "cost": 0.0145768,
+     "prompt_tokens": 1007,
+     "completion_tokens": 1881,
+     "reasoning_tokens": 1702
+    },
+    {
+     "id": "galaxea_071",
+     "cost": 0.010409,
+     "prompt_tokens": 665,
+     "completion_tokens": 1354,
+     "reasoning_tokens": 1273
+    },
+    {
+     "id": "galaxea_073",
+     "cost": 0.015967,
+     "prompt_tokens": 1520,
+     "completion_tokens": 1977,
+     "reasoning_tokens": 1759
+    },
+    {
+     "id": "galaxea_075",
+     "cost": 0.0313446,
+     "prompt_tokens": 1349,
+     "completion_tokens": 4208,
+     "reasoning_tokens": 4015
+    },
+    {
+     "id": "homer_11",
+     "cost": 0.078967,
+     "prompt_tokens": 1520,
+     "completion_tokens": 10977,
+     "reasoning_tokens": 10214
+    }
+   ]
+  },
+  "z-ai/glm-5.3-flash": {
+   "episodes": 100,
+   "video_s": 4456.9,
+   "usd": 0.342,
+   "usd_per_video_hour": 0.277,
+   "max_tokens": 32768,
+   "note": "every billed request, including retries of truncated or failed ones",
+   "requests": [
+    {
+     "id": "homer_1",
+     "cost": 0.01278052,
+     "prompt_tokens": 2739,
+     "completion_tokens": 32768,
+     "reasoning_tokens": 32768
+    },
+    {
+     "id": "homer_3",
+     "cost": 0.00256524,
+     "prompt_tokens": 16247,
+     "completion_tokens": 1620,
+     "reasoning_tokens": 1407
+    },
+    {
+     "id": "homer_7",
+     "cost": 0.0012381,
+     "prompt_tokens": 2737,
+     "completion_tokens": 2948,
+     "reasoning_tokens": 2321
+    },
+    {
+     "id": "homer_10",
+     "cost": 0.00403688,
+     "prompt_tokens": 29847,
+     "completion_tokens": 1198,
+     "reasoning_tokens": 925
+    },
+    {
+     "id": "homer_2",
+     "cost": 0.00438004,
+     "prompt_tokens": 25645,
+     "completion_tokens": 3428,
+     "reasoning_tokens": 2742
+    },
+    {
+     "id": "homer_15",
+     "cost": 0.0037936,
+     "prompt_tokens": 21993,
+     "completion_tokens": 3038,
+     "reasoning_tokens": 2188
+    },
+    {
+     "id": "homer_33",
+     "cost": 0.00218952,
+     "prompt_tokens": 12033,
+     "completion_tokens": 1962,
+     "reasoning_tokens": 1723
+    },
+    {
+     "id": "homer_1",
+     "cost": 0.01566868,
+     "prompt_tokens": 26807,
+     "completion_tokens": 32768,
+     "reasoning_tokens": 32768
+    },
+    {
+     "id": "homer_29",
+     "cost": 0.00235255,
+     "prompt_tokens": 2737,
+     "completion_tokens": 3884,
+     "reasoning_tokens": 3649
+    },
+    {
+     "id": "homer_11",
+     "cost": 0.002244105,
+     "prompt_tokens": 8793,
+     "completion_tokens": 6969,
+     "reasoning_tokens": 6283
+    },
+    {
+     "id": "homer_4",
+     "cost": 0.00532449,
+     "prompt_tokens": 2737,
+     "completion_tokens": 17039,
+     "reasoning_tokens": 16436
+    },
+    {
+     "id": "homer_12",
+     "cost": 0.00394894,
+     "prompt_tokens": 2739,
+     "completion_tokens": 9527,
+     "reasoning_tokens": 8918
+    },
+    {
+     "id": "homer_9",
+     "cost": 0.01983325,
+     "prompt_tokens": 22995,
+     "completion_tokens": 32768,
+     "reasoning_tokens": 32772
+    },
+    {
+     "id": "homer_5",
+     "cost": 0.002579475,
+     "prompt_tokens": 8595,
+     "completion_tokens": 8420,
+     "reasoning_tokens": 7869
+    },
+    {
+     "id": "homer_37",
+     "cost": 0.00106091,
+     "prompt_tokens": 2737,
+     "completion_tokens": 2337,
+     "reasoning_tokens": 2120
+    },
+    {
+     "id": "homer_50",
+     "cost": 0.00103191,
+     "prompt_tokens": 2737,
+     "completion_tokens": 2237,
+     "reasoning_tokens": 1981
+    },
+    {
+     "id": "homer_56",
+     "cost": 0.00111746,
+     "prompt_tokens": 2737,
+     "completion_tokens": 2532,
+     "reasoning_tokens": 2174
+    },
+    {
+     "id": "homer_39",
+     "cost": 0.0014556,
+     "prompt_tokens": 2737,
+     "completion_tokens": 3698,
+     "reasoning_tokens": 3105
+    },
+    {
+     "id": "homer_40",
+     "cost": 0.00523691,
+     "prompt_tokens": 2737,
+     "completion_tokens": 16737,
+     "reasoning_tokens": 16445
+    },
+    {
+     "id": "homer_48",
+     "cost": 0.00179229,
+     "prompt_tokens": 2737,
+     "completion_tokens": 4859,
+     "reasoning_tokens": 4357
+    },
+    {
+     "id": "robointer_droid_000001",
+     "cost": 0.00061655,
+     "prompt_tokens": 1907,
+     "completion_tokens": 661,
+     "reasoning_tokens": 554
+    },
+    {
+     "id": "robointer_droid_000002",
+     "cost": 0.00076025,
+     "prompt_tokens": 1555,
+     "completion_tokens": 1054,
+     "reasoning_tokens": 1021
+    },
+    {
+     "id": "robointer_droid_000004",
+     "cost": 0.000118734,
+     "prompt_tokens": 1907,
+     "completion_tokens": 210,
+     "reasoning_tokens": 107
+    },
+    {
+     "id": "robointer_droid_000003",
+     "cost": 0.00068555,
+     "prompt_tokens": 1907,
+     "completion_tokens": 799,
+     "reasoning_tokens": 696
+    },
+    {
+     "id": "robointer_droid_000005",
+     "cost": 0.00079764,
+     "prompt_tokens": 2239,
+     "completion_tokens": 1392,
+     "reasoning_tokens": 1233
+    },
+    {
+     "id": "robointer_droid_000009",
+     "cost": 0.00060215,
+     "prompt_tokens": 2091,
+     "completion_tokens": 577,
+     "reasoning_tokens": 479
+    },
+    {
+     "id": "homer_38",
+     "cost": 0.0031871625,
+     "prompt_tokens": 15187,
+     "completion_tokens": 3943,
+     "reasoning_tokens": 3697
+    },
+    {
+     "id": "robointer_droid_000008",
+     "cost": 0.000293125,
+     "prompt_tokens": 2405,
+     "completion_tokens": 570,
+     "reasoning_tokens": 540
+    },
+    {
+     "id": "robointer_droid_000010",
+     "cost": 0.00099665,
+     "prompt_tokens": 2091,
+     "completion_tokens": 1366,
+     "reasoning_tokens": 1261
+    },
+    {
+     "id": "robointer_droid_000011",
+     "cost": 0.00072706,
+     "prompt_tokens": 2737,
+     "completion_tokens": 1049,
+     "reasoning_tokens": 929
+    },
+    {
+     "id": "robointer_droid_000013",
+     "cost": 0.00083575,
+     "prompt_tokens": 2225,
+     "completion_tokens": 1004,
+     "reasoning_tokens": 938
+    },
+    {
+     "id": "robointer_droid_000012",
+     "cost": 0.000268614,
+     "prompt_tokens": 2571,
+     "completion_tokens": 873,
+     "reasoning_tokens": 759
+    },
+    {
+     "id": "robointer_droid_000014",
+     "cost": 0.0012150625,
+     "prompt_tokens": 2737,
+     "completion_tokens": 1123,
+     "reasoning_tokens": 1004
+    },
+    {
+     "id": "homer_41",
+     "cost": 0.0060608,
+     "prompt_tokens": 2737,
+     "completion_tokens": 19578,
+     "reasoning_tokens": 19056
+    },
+    {
+     "id": "robointer_droid_000021",
+     "cost": 0.00068596,
+     "prompt_tokens": 3069,
+     "completion_tokens": 836,
+     "reasoning_tokens": 709
+    },
+    {
+     "id": "robointer_droid_000023",
+     "cost": 0.00073802,
+     "prompt_tokens": 3069,
+     "completion_tokens": 973,
+     "reasoning_tokens": 849
+    },
+    {
+     "id": "robointer_droid_000019",
+     "cost": 0.00145355,
+     "prompt_tokens": 2737,
+     "completion_tokens": 2086,
+     "reasoning_tokens": 1921
+    },
+    {
+     "id": "robointer_droid_000022",
+     "cost": 0.00108208,
+     "prompt_tokens": 3235,
+     "completion_tokens": 1826,
+     "reasoning_tokens": 1693
+    },
+    {
+     "id": "robointer_droid_000024",
+     "cost": 0.00092726,
+     "prompt_tokens": 3069,
+     "completion_tokens": 1471,
+     "reasoning_tokens": 1330
+    },
+    {
+     "id": "robointer_droid_000027",
+     "cost": 0.00113755,
+     "prompt_tokens": 2627,
+     "completion_tokens": 1487,
+     "reasoning_tokens": 1324
+    },
+    {
+     "id": "robointer_droid_000029",
+     "cost": 0.00104645,
+     "prompt_tokens": 3163,
+     "completion_tokens": 1144,
+     "reasoning_tokens": 1080
+    },
+    {
+     "id": "robointer_droid_000034",
+     "cost": 0.00087605,
+     "prompt_tokens": 2737,
+     "completion_tokens": 931,
+     "reasoning_tokens": 895
+    },
+    {
+     "id": "robointer_droid_000025",
+     "cost": 0.00099748,
+     "prompt_tokens": 2739,
+     "completion_tokens": 1760,
+     "reasoning_tokens": 1692
+    },
+    {
+     "id": "homer_52",
+     "cost": 0.00523372,
+     "prompt_tokens": 2737,
+     "completion_tokens": 16726,
+     "reasoning_tokens": 16440
+    },
+    {
+     "id": "robointer_droid_000036",
+     "cost": 0.00161145,
+     "prompt_tokens": 3833,
+     "completion_tokens": 2073,
+     "reasoning_tokens": 1910
+    },
+    {
+     "id": "robointer_droid_000032",
+     "cost": 0.00111079,
+     "prompt_tokens": 2737,
+     "completion_tokens": 2509,
+     "reasoning_tokens": 2318
+    },
+    {
+     "id": "robointer_droid_000039",
+     "cost": 0.0010000625,
+     "prompt_tokens": 2737,
+     "completion_tokens": 779,
+     "reasoning_tokens": 722
+    },
+    {
+     "id": "robointer_droid_000043",
+     "cost": 0.0013475,
+     "prompt_tokens": 5393,
+     "completion_tokens": 1843,
+     "reasoning_tokens": 1663
+    },
+    {
+     "id": "robointer_droid_000037",
+     "cost": 0.00136255,
+     "prompt_tokens": 2737,
+     "completion_tokens": 1904,
+     "reasoning_tokens": 1735
+    },
+    {
+     "id": "robointer_droid_000028",
+     "cost": 0.00119275,
+     "prompt_tokens": 3235,
+     "completion_tokens": 1415,
+     "reasoning_tokens": 1345
+    },
+    {
+     "id": "robointer_droid_000044",
+     "cost": 0.00130905,
+     "prompt_tokens": 2737,
+     "completion_tokens": 1797,
+     "reasoning_tokens": 1639
+    },
+    {
+     "id": "robointer_droid_000046",
+     "cost": 0.00140704,
+     "prompt_tokens": 6057,
+     "completion_tokens": 1790,
+     "reasoning_tokens": 1628
+    },
+    {
+     "id": "robointer_droid_000045",
+     "cost": 0.00192175,
+     "prompt_tokens": 4905,
+     "completion_tokens": 2372,
+     "reasoning_tokens": 2161
+    },
+    {
+     "id": "robointer_droid_000033",
+     "cost": 0.0015595125,
+     "prompt_tokens": 4729,
+     "completion_tokens": 2740,
+     "reasoning_tokens": 2599
+    },
+    {
+     "id": "robointer_droid_000047",
+     "cost": 0.00154686,
+     "prompt_tokens": 7219,
+     "completion_tokens": 1791,
+     "reasoning_tokens": 1560
+    },
+    {
+     "id": "robointer_droid_000038",
+     "cost": 0.001946,
+     "prompt_tokens": 4730,
+     "completion_tokens": 2473,
+     "reasoning_tokens": 2268
+    },
+    {
+     "id": "robointer_droid_000050",
+     "cost": 0.0019425625,
+     "prompt_tokens": 2737,
+     "completion_tokens": 2287,
+     "reasoning_tokens": 2085
+    },
+    {
+     "id": "robointer_droid_000058",
+     "cost": 0.00075757,
+     "prompt_tokens": 2737,
+     "completion_tokens": 1291,
+     "reasoning_tokens": 1125
+    },
+    {
+     "id": "homer_60",
+     "cost": 0.01679455,
+     "prompt_tokens": 2737,
+     "completion_tokens": 32768,
+     "reasoning_tokens": 32768
+    },
+    {
+     "id": "robointer_droid_000057",
+     "cost": 0.00262,
+     "prompt_tokens": 12365,
+     "completion_tokens": 2990,
+     "reasoning_tokens": 2728
+    },
+    {
+     "id": "robointer_droid_000060",
+     "cost": 0.00114472,
+     "prompt_tokens": 2737,
+     "completion_tokens": 2626,
+     "reasoning_tokens": 2429
+    },
+    {
+     "id": "robointer_droid_000042",
+     "cost": 0.00522125,
+     "prompt_tokens": 2737,
+     "completion_tokens": 16683,
+     "reasoning_tokens": 16682
+    },
+    {
+     "id": "galaxea_007",
+     "cost": 0.00129798,
+     "prompt_tokens": 6057,
+     "completion_tokens": 1503,
+     "reasoning_tokens": 1346
+    },
+    {
+     "id": "robointer_droid_000035",
+     "cost": 0.01303924,
+     "prompt_tokens": 4895,
+     "completion_tokens": 32768,
+     "reasoning_tokens": 32768
+    },
+    {
+     "id": "robointer_droid_000055",
+     "cost": 0.0052691,
+     "prompt_tokens": 2737,
+     "completion_tokens": 16848,
+     "reasoning_tokens": 16436
+    },
+    {
+     "id": "galaxea_013",
+     "cost": 0.00118855,
+     "prompt_tokens": 2737,
+     "completion_tokens": 1556,
+     "reasoning_tokens": 1358
+    },
+    {
+     "id": "galaxea_011",
+     "cost": 0.0015833,
+     "prompt_tokens": 5062,
+     "completion_tokens": 1648,
+     "reasoning_tokens": 1422
+    },
+    {
+     "id": "galaxea_033",
+     "cost": 0.00119522,
+     "prompt_tokens": 5891,
+     "completion_tokens": 1285,
+     "reasoning_tokens": 1069
+    },
+    {
+     "id": "galaxea_028",
+     "cost": 0.00083152,
+     "prompt_tokens": 2737,
+     "completion_tokens": 1546,
+     "reasoning_tokens": 1355
+    },
+    {
+     "id": "galaxea_037",
+     "cost": 0.0010209,
+     "prompt_tokens": 3235,
+     "completion_tokens": 1665,
+     "reasoning_tokens": 1456
+    },
+    {
+     "id": "robointer_droid_000061",
+     "cost": 0.0209931875,
+     "prompt_tokens": 2737,
+     "completion_tokens": 32768,
+     "reasoning_tokens": 32768
+    },
+    {
+     "id": "robointer_droid_000059",
+     "cost": 0.01397548,
+     "prompt_tokens": 12697,
+     "completion_tokens": 32768,
+     "reasoning_tokens": 32768
+    },
+    {
+     "id": "galaxea_041",
+     "cost": 0.00105752,
+     "prompt_tokens": 4563,
+     "completion_tokens": 1342,
+     "reasoning_tokens": 1204
+    },
+    {
+     "id": "robointer_droid_000056",
+     "cost": 0.01375636,
+     "prompt_tokens": 10871,
+     "completion_tokens": 32768,
+     "reasoning_tokens": 32768
+    },
+    {
+     "id": "galaxea_047",
+     "cost": 0.00104795,
+     "prompt_tokens": 1823,
+     "completion_tokens": 1549,
+     "reasoning_tokens": 1384
+    },
+    {
+     "id": "galaxea_049",
+     "cost": 0.0007072,
+     "prompt_tokens": 2239,
+     "completion_tokens": 1154,
+     "reasoning_tokens": 965
+    },
+    {
+     "id": "galaxea_039",
+     "cost": 0.00104505,
+     "prompt_tokens": 2737,
+     "completion_tokens": 1269,
+     "reasoning_tokens": 1178
+    },
+    {
+     "id": "galaxea_043",
+     "cost": 0.00109418,
+     "prompt_tokens": 1743,
+     "completion_tokens": 2329,
+     "reasoning_tokens": 2202
+    },
+    {
+     "id": "galaxea_050",
+     "cost": 0.00067016,
+     "prompt_tokens": 2239,
+     "completion_tokens": 1230,
+     "reasoning_tokens": 1112
+    },
+    {
+     "id": "galaxea_045",
+     "cost": 0.000460895,
+     "prompt_tokens": 2239,
+     "completion_tokens": 1314,
+     "reasoning_tokens": 1216
+    },
+    {
+     "id": "galaxea_052",
+     "cost": 0.00074904,
+     "prompt_tokens": 2239,
+     "completion_tokens": 1502,
+     "reasoning_tokens": 1319
+    },
+    {
+     "id": "galaxea_058",
+     "cost": 0.00070535,
+     "prompt_tokens": 1689,
+     "completion_tokens": 904,
+     "reasoning_tokens": 805
+    },
+    {
+     "id": "galaxea_065",
+     "cost": 0.00057276,
+     "prompt_tokens": 745,
+     "completion_tokens": 1272,
+     "reasoning_tokens": 1155
+    },
+    {
+     "id": "galaxea_062",
+     "cost": 0.00102955,
+     "prompt_tokens": 1907,
+     "completion_tokens": 1487,
+     "reasoning_tokens": 1394
+    },
+    {
+     "id": "galaxea_002",
+     "cost": 0.01728055,
+     "prompt_tokens": 5977,
+     "completion_tokens": 32768,
+     "reasoning_tokens": 32770
+    },
+    {
+     "id": "galaxea_067",
+     "cost": 0.00051814,
+     "prompt_tokens": 1243,
+     "completion_tokens": 971,
+     "reasoning_tokens": 878
+    },
+    {
+     "id": "galaxea_060",
+     "cost": 0.00049211,
+     "prompt_tokens": 1077,
+     "completion_tokens": 1177,
+     "reasoning_tokens": 1138
+    },
+    {
+     "id": "galaxea_069",
+     "cost": 0.00084925,
+     "prompt_tokens": 1575,
+     "completion_tokens": 1226,
+     "reasoning_tokens": 1089
+    },
+    {
+     "id": "galaxea_075",
+     "cost": 0.00038715,
+     "prompt_tokens": 2239,
+     "completion_tokens": 1593,
+     "reasoning_tokens": 1530
+    },
+    {
+     "id": "galaxea_071",
+     "cost": 0.00111665,
+     "prompt_tokens": 911,
+     "completion_tokens": 1960,
+     "reasoning_tokens": 1884
+    },
+    {
+     "id": "robointer_droid_000062",
+     "cost": 0.003120825,
+     "prompt_tokens": 7785,
+     "completion_tokens": 10895,
+     "reasoning_tokens": 10444
+    },
+    {
+     "id": "galaxea_073",
+     "cost": 0.0011618625,
+     "prompt_tokens": 2571,
+     "completion_tokens": 2327,
+     "reasoning_tokens": 2225
+    },
+    {
+     "id": "galaxea_009",
+     "cost": 0.002106826,
+     "prompt_tokens": 6721,
+     "completion_tokens": 9916,
+     "reasoning_tokens": 9713
+    },
+    {
+     "id": "robointer_droid_000015",
+     "cost": 0.00045916,
+     "prompt_tokens": 2737,
+     "completion_tokens": 262,
+     "reasoning_tokens": 131
+    },
+    {
+     "id": "robointer_droid_000006",
+     "cost": 0.00052371,
+     "prompt_tokens": 2239,
+     "completion_tokens": 725,
+     "reasoning_tokens": 660
+    },
+    {
+     "id": "robointer_droid_000007",
+     "cost": 0.0015003125,
+     "prompt_tokens": 2405,
+     "completion_tokens": 1679,
+     "reasoning_tokens": 1593
+    },
+    {
+     "id": "robointer_droid_000017",
+     "cost": 0.0013242,
+     "prompt_tokens": 2903,
+     "completion_tokens": 2568,
+     "reasoning_tokens": 2485
+    },
+    {
+     "id": "homer_9",
+     "cost": 0.00395412,
+     "prompt_tokens": 28467,
+     "completion_tokens": 1416,
+     "reasoning_tokens": 1233
+    },
+    {
+     "id": "robointer_droid_000035",
+     "cost": 0.00060355,
+     "prompt_tokens": 2737,
+     "completion_tokens": 386,
+     "reasoning_tokens": 383
+    },
+    {
+     "id": "robointer_droid_000042",
+     "cost": 0.00088655,
+     "prompt_tokens": 2737,
+     "completion_tokens": 952,
+     "reasoning_tokens": 862
+    },
+    {
+     "id": "robointer_droid_000056",
+     "cost": 0.00207516,
+     "prompt_tokens": 10871,
+     "completion_tokens": 2028,
+     "reasoning_tokens": 1859
+    },
+    {
+     "id": "robointer_droid_000059",
+     "cost": 0.00262975,
+     "prompt_tokens": 10265,
+     "completion_tokens": 2180,
+     "reasoning_tokens": 1935
+    },
+    {
+     "id": "robointer_droid_000016",
+     "cost": 0.000563345,
+     "prompt_tokens": 2737,
+     "completion_tokens": 1606,
+     "reasoning_tokens": 1517
+    },
+    {
+     "id": "homer_53",
+     "cost": 0.000821275,
+     "prompt_tokens": 7883,
+     "completion_tokens": 1287,
+     "reasoning_tokens": 1156
+    },
+    {
+     "id": "homer_60",
+     "cost": 0.0026129625,
+     "prompt_tokens": 12033,
+     "completion_tokens": 3358,
+     "reasoning_tokens": 2918
+    },
+    {
+     "id": "robointer_droid_000030",
+     "cost": 0.00268855,
+     "prompt_tokens": 2737,
+     "completion_tokens": 4556,
+     "reasoning_tokens": 4379
+    },
+    {
+     "id": "homer_59",
+     "cost": 0.00526707,
+     "prompt_tokens": 2737,
+     "completion_tokens": 16841,
+     "reasoning_tokens": 16443
+    },
+    {
+     "id": "homer_1",
+     "cost": 0.01566868,
+     "prompt_tokens": 26807,
+     "completion_tokens": 32768,
+     "reasoning_tokens": 32768
+    },
+    {
+     "id": "galaxea_002",
+     "cost": 0.01657399,
+     "prompt_tokens": 5977,
+     "completion_tokens": 32768,
+     "reasoning_tokens": 32768
+    },
+    {
+     "id": "robointer_droid_000061",
+     "cost": 0.002191305,
+     "prompt_tokens": 7785,
+     "completion_tokens": 7022,
+     "reasoning_tokens": 6414
+    }
+   ]
+  },
+  "qwen/qwen3.8-27b": {
+   "episodes": 100,
+   "video_s": 4456.9,
+   "usd": 0.989,
+   "usd_per_video_hour": 0.799,
+   "max_tokens": 32768,
+   "note": "every billed request, including retries of truncated or failed ones",
+   "requests": [
+    {
+     "id": "homer_1",
+     "cost": 0.01577865,
+     "prompt_tokens": 12321,
+     "completion_tokens": 7197,
+     "reasoning_tokens": 6672
+    },
+    {
+     "id": "homer_3",
+     "cost": 0.0054046,
+     "prompt_tokens": 12983,
+     "completion_tokens": 1872,
+     "reasoning_tokens": 1564
+    },
+    {
+     "id": "homer_10",
+     "cost": 0.0052454,
+     "prompt_tokens": 12232,
+     "completion_tokens": 1866,
+     "reasoning_tokens": 1612
+    },
+    {
+     "id": "homer_7",
+     "cost": 0.003360175,
+     "prompt_tokens": 2059,
+     "completion_tokens": 2857,
+     "reasoning_tokens": 2397
+    },
+    {
+     "id": "homer_9",
+     "cost": 0.01204195,
+     "prompt_tokens": 13081,
+     "completion_tokens": 5095,
+     "reasoning_tokens": 4790
+    },
+    {
+     "id": "homer_4",
+     "cost": 0.0080701,
+     "prompt_tokens": 12323,
+     "completion_tokens": 3030,
+     "reasoning_tokens": 2588
+    },
+    {
+     "id": "homer_5",
+     "cost": 0.01343365,
+     "prompt_tokens": 13139,
+     "completion_tokens": 5841,
+     "reasoning_tokens": 5515
+    },
+    {
+     "id": "homer_29",
+     "cost": 0.00693875,
+     "prompt_tokens": 10394,
+     "completion_tokens": 2627,
+     "reasoning_tokens": 2253
+    },
+    {
+     "id": "homer_2",
+     "cost": 0.0104608,
+     "prompt_tokens": 11789,
+     "completion_tokens": 4380,
+     "reasoning_tokens": 3604
+    },
+    {
+     "id": "homer_11",
+     "cost": 0.0162973,
+     "prompt_tokens": 12419,
+     "completion_tokens": 9209,
+     "reasoning_tokens": 7638
+    },
+    {
+     "id": "homer_12",
+     "cost": 0.01811675,
+     "prompt_tokens": 12634,
+     "completion_tokens": 8427,
+     "reasoning_tokens": 6378
+    },
+    {
+     "id": "homer_33",
+     "cost": 0.0041708,
+     "prompt_tokens": 8944,
+     "completion_tokens": 1588,
+     "reasoning_tokens": 1303
+    },
+    {
+     "id": "homer_50",
+     "cost": 0.0048571,
+     "prompt_tokens": 5798,
+     "completion_tokens": 2465,
+     "reasoning_tokens": 2096
+    },
+    {
+     "id": "homer_15",
+     "cost": 0.0179682,
+     "prompt_tokens": 12511,
+     "completion_tokens": 8360,
+     "reasoning_tokens": 7330
+    },
+    {
+     "id": "homer_41",
+     "cost": 0.0088052,
+     "prompt_tokens": 6766,
+     "completion_tokens": 4968,
+     "reasoning_tokens": 4428
+    },
+    {
+     "id": "homer_37",
+     "cost": 0.0105047,
+     "prompt_tokens": 8216,
+     "completion_tokens": 4790,
+     "reasoning_tokens": 4517
+    },
+    {
+     "id": "homer_39",
+     "cost": 0.01123285,
+     "prompt_tokens": 7611,
+     "completion_tokens": 5249,
+     "reasoning_tokens": 4900
+    },
+    {
+     "id": "homer_56",
+     "cost": 0.0061729,
+     "prompt_tokens": 6887,
+     "completion_tokens": 3197,
+     "reasoning_tokens": 2800
+    },
+    {
+     "id": "homer_48",
+     "cost": 0.0177454,
+     "prompt_tokens": 6887,
+     "completion_tokens": 10912,
+     "reasoning_tokens": 10286
+    },
+    {
+     "id": "robointer_droid_000001",
+     "cost": 0.0051754,
+     "prompt_tokens": 1442,
+     "completion_tokens": 3258,
+     "reasoning_tokens": 3106
+    },
+    {
+     "id": "robointer_droid_000002",
+     "cost": 0.0040311,
+     "prompt_tokens": 1563,
+     "completion_tokens": 2479,
+     "reasoning_tokens": 2321
+    },
+    {
+     "id": "homer_52",
+     "cost": 0.0060437,
+     "prompt_tokens": 4707,
+     "completion_tokens": 2758,
+     "reasoning_tokens": 2443
+    },
+    {
+     "id": "robointer_droid_000003",
+     "cost": 0.0030709,
+     "prompt_tokens": 1442,
+     "completion_tokens": 1855,
+     "reasoning_tokens": 1776
+    },
+    {
+     "id": "robointer_droid_000010",
+     "cost": 0.0030239,
+     "prompt_tokens": 2047,
+     "completion_tokens": 1743,
+     "reasoning_tokens": 1567
+    },
+    {
+     "id": "robointer_droid_000011",
+     "cost": 0.0038853,
+     "prompt_tokens": 2166,
+     "completion_tokens": 1866,
+     "reasoning_tokens": 1754
+    },
+    {
+     "id": "robointer_droid_000014",
+     "cost": 0.0026594,
+     "prompt_tokens": 2047,
+     "completion_tokens": 1500,
+     "reasoning_tokens": 1347
+    },
+    {
+     "id": "robointer_droid_000013",
+     "cost": 0.0046711,
+     "prompt_tokens": 2168,
+     "completion_tokens": 2825,
+     "reasoning_tokens": 2747
+    },
+    {
+     "id": "robointer_droid_000012",
+     "cost": 0.00613105,
+     "prompt_tokens": 2045,
+     "completion_tokens": 3093,
+     "reasoning_tokens": 2900
+    },
+    {
+     "id": "homer_60",
+     "cost": 0.0094176,
+     "prompt_tokens": 8823,
+     "completion_tokens": 5102,
+     "reasoning_tokens": 4458
+    },
+    {
+     "id": "robointer_droid_000015",
+     "cost": 0.0055651,
+     "prompt_tokens": 2166,
+     "completion_tokens": 2774,
+     "reasoning_tokens": 2674
+    },
+    {
+     "id": "robointer_droid_000016",
+     "cost": 0.0076876,
+     "prompt_tokens": 2168,
+     "completion_tokens": 4836,
+     "reasoning_tokens": 4728
+    },
+    {
+     "id": "robointer_droid_000021",
+     "cost": 0.0077628,
+     "prompt_tokens": 2289,
+     "completion_tokens": 4870,
+     "reasoning_tokens": 4752
+    },
+    {
+     "id": "robointer_droid_000022",
+     "cost": 0.005639,
+     "prompt_tokens": 2410,
+     "completion_tokens": 3438,
+     "reasoning_tokens": 3284
+    },
+    {
+     "id": "robointer_droid_000017",
+     "cost": 0.0075813,
+     "prompt_tokens": 2289,
+     "completion_tokens": 4749,
+     "reasoning_tokens": 4575
+    },
+    {
+     "id": "robointer_droid_000039",
+     "cost": 0.0033295,
+     "prompt_tokens": 3620,
+     "completion_tokens": 1737,
+     "reasoning_tokens": 1621
+    },
+    {
+     "id": "robointer_droid_000028",
+     "cost": 0.0103102,
+     "prompt_tokens": 2531,
+     "completion_tokens": 6536,
+     "reasoning_tokens": 6419
+    },
+    {
+     "id": "robointer_droid_000044",
+     "cost": 0.00533995,
+     "prompt_tokens": 4102,
+     "completion_tokens": 2443,
+     "reasoning_tokens": 2215
+    },
+    {
+     "id": "robointer_droid_000047",
+     "cost": 0.004738,
+     "prompt_tokens": 5435,
+     "completion_tokens": 2434,
+     "reasoning_tokens": 2231
+    },
+    {
+     "id": "robointer_droid_000042",
+     "cost": 0.00682535,
+     "prompt_tokens": 3981,
+     "completion_tokens": 3259,
+     "reasoning_tokens": 3114
+    },
+    {
+     "id": "robointer_droid_000056",
+     "cost": 0.0087622,
+     "prompt_tokens": 7976,
+     "completion_tokens": 4778,
+     "reasoning_tokens": 4581
+    },
+    {
+     "id": "robointer_droid_000055",
+     "cost": 0.009683,
+     "prompt_tokens": 7974,
+     "completion_tokens": 4372,
+     "reasoning_tokens": 4178
+    },
+    {
+     "id": "homer_40",
+     "cost": 0.062143,
+     "prompt_tokens": 7611,
+     "completion_tokens": 32768,
+     "reasoning_tokens": 32768
+    },
+    {
+     "id": "robointer_droid_000059",
+     "cost": 0.0095174,
+     "prompt_tokens": 9307,
+     "completion_tokens": 5104,
+     "reasoning_tokens": 4810
+    },
+    {
+     "id": "galaxea_009",
+     "cost": 0.0056764,
+     "prompt_tokens": 5072,
+     "completion_tokens": 3108,
+     "reasoning_tokens": 2833
+    },
+    {
+     "id": "galaxea_007",
+     "cost": 0.0064974,
+     "prompt_tokens": 4467,
+     "completion_tokens": 3736,
+     "reasoning_tokens": 3435
+    },
+    {
+     "id": "galaxea_011",
+     "cost": 0.0058279,
+     "prompt_tokens": 3739,
+     "completion_tokens": 2746,
+     "reasoning_tokens": 2526
+    },
+    {
+     "id": "robointer_droid_000057",
+     "cost": 0.01361575,
+     "prompt_tokens": 9184,
+     "completion_tokens": 6367,
+     "reasoning_tokens": 6092
+    },
+    {
+     "id": "galaxea_028",
+     "cost": 0.0040605,
+     "prompt_tokens": 4830,
+     "completion_tokens": 2063,
+     "reasoning_tokens": 1839
+    },
+    {
+     "id": "galaxea_002",
+     "cost": 0.004446575,
+     "prompt_tokens": 2051,
+     "completion_tokens": 3893,
+     "reasoning_tokens": 3719
+    },
+    {
+     "id": "galaxea_013",
+     "cost": 0.00247625,
+     "prompt_tokens": 2048,
+     "completion_tokens": 2017,
+     "reasoning_tokens": 1884
+    },
+    {
+     "id": "galaxea_037",
+     "cost": 0.005384,
+     "prompt_tokens": 2410,
+     "completion_tokens": 3268,
+     "reasoning_tokens": 3022
+    },
+    {
+     "id": "galaxea_045",
+     "cost": 0.002845,
+     "prompt_tokens": 1682,
+     "completion_tokens": 1356,
+     "reasoning_tokens": 1210
+    },
+    {
+     "id": "galaxea_041",
+     "cost": 0.0053768,
+     "prompt_tokens": 3499,
+     "completion_tokens": 3118,
+     "reasoning_tokens": 3023
+    },
+    {
+     "id": "galaxea_043",
+     "cost": 0.00347355,
+     "prompt_tokens": 1319,
+     "completion_tokens": 1735,
+     "reasoning_tokens": 1627
+    },
+    {
+     "id": "galaxea_047",
+     "cost": 0.0027175,
+     "prompt_tokens": 1803,
+     "completion_tokens": 1274,
+     "reasoning_tokens": 1153
+    },
+    {
+     "id": "galaxea_033",
+     "cost": 0.0083576,
+     "prompt_tokens": 4344,
+     "completion_tokens": 4048,
+     "reasoning_tokens": 3886
+    },
+    {
+     "id": "galaxea_050",
+     "cost": 0.00293935,
+     "prompt_tokens": 1682,
+     "completion_tokens": 1407,
+     "reasoning_tokens": 1296
+    },
+    {
+     "id": "galaxea_049",
+     "cost": 0.00299685,
+     "prompt_tokens": 1803,
+     "completion_tokens": 1425,
+     "reasoning_tokens": 1310
+    },
+    {
+     "id": "homer_38",
+     "cost": 0.0628448,
+     "prompt_tokens": 11120,
+     "completion_tokens": 32768,
+     "reasoning_tokens": 32768
+    },
+    {
+     "id": "galaxea_065",
+     "cost": 0.0015977,
+     "prompt_tokens": 721,
+     "completion_tokens": 969,
+     "reasoning_tokens": 886
+    },
+    {
+     "id": "galaxea_058",
+     "cost": 0.00261915,
+     "prompt_tokens": 1561,
+     "completion_tokens": 1247,
+     "reasoning_tokens": 1131
+    },
+    {
+     "id": "galaxea_060",
+     "cost": 0.0024527,
+     "prompt_tokens": 961,
+     "completion_tokens": 1507,
+     "reasoning_tokens": 1446
+    },
+    {
+     "id": "galaxea_071",
+     "cost": 0.00133705,
+     "prompt_tokens": 719,
+     "completion_tokens": 645,
+     "reasoning_tokens": 573
+    },
+    {
+     "id": "galaxea_067",
+     "cost": 0.0026987,
+     "prompt_tokens": 961,
+     "completion_tokens": 1671,
+     "reasoning_tokens": 1593
+    },
+    {
+     "id": "galaxea_069",
+     "cost": 0.0031221,
+     "prompt_tokens": 1199,
+     "completion_tokens": 1558,
+     "reasoning_tokens": 1441
+    },
+    {
+     "id": "galaxea_062",
+     "cost": 0.00625425,
+     "prompt_tokens": 1440,
+     "completion_tokens": 3225,
+     "reasoning_tokens": 3118
+    },
+    {
+     "id": "galaxea_073",
+     "cost": 0.0044215,
+     "prompt_tokens": 1924,
+     "completion_tokens": 2182,
+     "reasoning_tokens": 2117
+    },
+    {
+     "id": "galaxea_052",
+     "cost": 0.010915,
+     "prompt_tokens": 1805,
+     "completion_tokens": 7036,
+     "reasoning_tokens": 6878
+    },
+    {
+     "id": "galaxea_075",
+     "cost": 0.0283345,
+     "prompt_tokens": 1805,
+     "completion_tokens": 18649,
+     "reasoning_tokens": 18646
+    },
+    {
+     "id": "robointer_droid_000050",
+     "cost": 0.0617074,
+     "prompt_tokens": 5433,
+     "completion_tokens": 32768,
+     "reasoning_tokens": 32768
+    },
+    {
+     "id": "galaxea_039",
+     "cost": 0.061901,
+     "prompt_tokens": 6401,
+     "completion_tokens": 32768,
+     "reasoning_tokens": 32768
+    },
+    {
+     "id": "robointer_droid_000005",
+     "cost": 0.0026498,
+     "prompt_tokens": 1684,
+     "completion_tokens": 1542,
+     "reasoning_tokens": 1416
+    },
+    {
+     "id": "robointer_droid_000007",
+     "cost": 0.00326695,
+     "prompt_tokens": 1803,
+     "completion_tokens": 1571,
+     "reasoning_tokens": 1454
+    },
+    {
+     "id": "robointer_droid_000009",
+     "cost": 0.00245695,
+     "prompt_tokens": 2045,
+     "completion_tokens": 1107,
+     "reasoning_tokens": 1021
+    },
+    {
+     "id": "robointer_droid_000008",
+     "cost": 0.002473,
+     "prompt_tokens": 1805,
+     "completion_tokens": 1408,
+     "reasoning_tokens": 1286
+    },
+    {
+     "id": "robointer_droid_000004",
+     "cost": 0.011752,
+     "prompt_tokens": 1440,
+     "completion_tokens": 3470,
+     "reasoning_tokens": 3005
+    },
+    {
+     "id": "robointer_droid_000019",
+     "cost": 0.0033878,
+     "prompt_tokens": 2287,
+     "completion_tokens": 1584,
+     "reasoning_tokens": 1389
+    },
+    {
+     "id": "robointer_droid_000006",
+     "cost": 0.00323535,
+     "prompt_tokens": 1682,
+     "completion_tokens": 1567,
+     "reasoning_tokens": 1492
+    },
+    {
+     "id": "homer_53",
+     "cost": 0.0059342,
+     "prompt_tokens": 5917,
+     "completion_tokens": 2568,
+     "reasoning_tokens": 2417
+    },
+    {
+     "id": "robointer_droid_000024",
+     "cost": 0.0045783,
+     "prompt_tokens": 2289,
+     "completion_tokens": 2747,
+     "reasoning_tokens": 2602
+    },
+    {
+     "id": "homer_40",
+     "cost": 0.0108196,
+     "prompt_tokens": 7613,
+     "completion_tokens": 6198,
+     "reasoning_tokens": 5909
+    },
+    {
+     "id": "robointer_droid_000023",
+     "cost": 0.00707685,
+     "prompt_tokens": 2408,
+     "completion_tokens": 3565,
+     "reasoning_tokens": 3424
+    },
+    {
+     "id": "robointer_droid_000029",
+     "cost": 0.00597685,
+     "prompt_tokens": 3013,
+     "completion_tokens": 2905,
+     "reasoning_tokens": 2819
+    },
+    {
+     "id": "robointer_droid_000033",
+     "cost": 0.00342075,
+     "prompt_tokens": 3497,
+     "completion_tokens": 1471,
+     "reasoning_tokens": 1388
+    },
+    {
+     "id": "robointer_droid_000025",
+     "cost": 0.00745425,
+     "prompt_tokens": 2408,
+     "completion_tokens": 3769,
+     "reasoning_tokens": 3637
+    },
+    {
+     "id": "robointer_droid_000032",
+     "cost": 0.00459735,
+     "prompt_tokens": 3497,
+     "completion_tokens": 2107,
+     "reasoning_tokens": 1946
+    },
+    {
+     "id": "homer_59",
+     "cost": 0.01213365,
+     "prompt_tokens": 7490,
+     "completion_tokens": 5749,
+     "reasoning_tokens": 4989
+    },
+    {
+     "id": "robointer_droid_000027",
+     "cost": 0.006842,
+     "prompt_tokens": 2410,
+     "completion_tokens": 4240,
+     "reasoning_tokens": 4123
+    },
+    {
+     "id": "robointer_droid_000030",
+     "cost": 0.006324,
+     "prompt_tokens": 3015,
+     "completion_tokens": 3814,
+     "reasoning_tokens": 3704
+    },
+    {
+     "id": "robointer_droid_000043",
+     "cost": 0.0036731,
+     "prompt_tokens": 4102,
+     "completion_tokens": 1542,
+     "reasoning_tokens": 1349
+    },
+    {
+     "id": "homer_38",
+     "cost": 0.01659665,
+     "prompt_tokens": 11120,
+     "completion_tokens": 7769,
+     "reasoning_tokens": 7055
+    },
+    {
+     "id": "robointer_droid_000037",
+     "cost": 0.0051525,
+     "prompt_tokens": 3618,
+     "completion_tokens": 2394,
+     "reasoning_tokens": 2247
+    },
+    {
+     "id": "robointer_droid_000034",
+     "cost": 0.0075612,
+     "prompt_tokens": 3618,
+     "completion_tokens": 3696,
+     "reasoning_tokens": 3614
+    },
+    {
+     "id": "robointer_droid_000035",
+     "cost": 0.0068915,
+     "prompt_tokens": 3618,
+     "completion_tokens": 3334,
+     "reasoning_tokens": 3222
+    },
+    {
+     "id": "robointer_droid_000038",
+     "cost": 0.0101714,
+     "prompt_tokens": 3497,
+     "completion_tokens": 5120,
+     "reasoning_tokens": 4925
+    },
+    {
+     "id": "robointer_droid_000050",
+     "cost": 0.0053425,
+     "prompt_tokens": 5435,
+     "completion_tokens": 2837,
+     "reasoning_tokens": 2517
+    },
+    {
+     "id": "robointer_droid_000045",
+     "cost": 0.0098336,
+     "prompt_tokens": 4588,
+     "completion_tokens": 5944,
+     "reasoning_tokens": 5733
+    },
+    {
+     "id": "robointer_droid_000036",
+     "cost": 0.0127478,
+     "prompt_tokens": 3499,
+     "completion_tokens": 8032,
+     "reasoning_tokens": 7866
+    },
+    {
+     "id": "galaxea_039",
+     "cost": 0.0051948,
+     "prompt_tokens": 6401,
+     "completion_tokens": 2116,
+     "reasoning_tokens": 1909
+    },
+    {
+     "id": "robointer_droid_000058",
+     "cost": 0.0091077,
+     "prompt_tokens": 9186,
+     "completion_tokens": 4847,
+     "reasoning_tokens": 4608
+    },
+    {
+     "id": "robointer_droid_000062",
+     "cost": 0.0078304,
+     "prompt_tokens": 13187,
+     "completion_tokens": 3462,
+     "reasoning_tokens": 3115
+    },
+    {
+     "id": "robointer_droid_000060",
+     "cost": 0.0109109,
+     "prompt_tokens": 9307,
+     "completion_tokens": 6033,
+     "reasoning_tokens": 5832
+    },
+    {
+     "id": "robointer_droid_000046",
+     "cost": 0.0137771,
+     "prompt_tokens": 4588,
+     "completion_tokens": 8573,
+     "reasoning_tokens": 8344
+    },
+    {
+     "id": "galaxea_075",
+     "cost": 0.00871705,
+     "prompt_tokens": 1803,
+     "completion_tokens": 4517,
+     "reasoning_tokens": 4452
+    },
+    {
+     "id": "robointer_droid_000061",
+     "cost": 0.0248,
+     "prompt_tokens": 13185,
+     "completion_tokens": 11980,
+     "reasoning_tokens": 11751
+    }
+   ]
+  }
+ }
+}
