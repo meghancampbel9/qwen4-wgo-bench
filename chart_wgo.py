@@ -118,5 +118,5 @@ def draw(theme: str, title: str) -> Path:
 
 
 if __name__ == "__main__":
-    title = sys.argv[1] if len(sys.argv) > 1 else "WGO-Bench: open and closed models, one harness"
+    title = sys.argv[1] if len(sys.argv) > 1 else "11 models on robot video subtask labeling (WGO-Bench)"
     print(draw("dark", title))
