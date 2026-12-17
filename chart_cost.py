@@ -1,7 +1,7 @@
 """WGO-Bench score against cost per video hour, for X: each model on its better input (as chart_wgo.py).
 
-Scores: scores.json "better_format" (score.py). API models: OpenRouter's billed cost for that input
-(costs.json). Qwen4-35B-A3B (best on native video): measured GPU time of its native-video pass on one L40S
+Scores: scores.json "better_format" (score.py). API models: the cost for that input at the
+provider's standard price (costs.json). Qwen4-35B-A3B (best on native video): measured GPU time of its native-video pass on one L40S
 (selfhosted_timing.json) at the RunPod rate.
 
     uv run --with matplotlib python chart_cost.py "<title>"   # writes charts/wgo_cost_dark.png
@@ -42,11 +42,15 @@ THEMES = {  # dataviz reference palette, slots 1-2 (blue, orange) and chrome; bo
 # name, score, $/video h, kind, label offset (dx, dy) in points from the dot, horizontal alignment
 POINTS = [
     ("Gemini 4 Carbon", *api("Gemini 4 Carbon", "google/gemini-4-carbon"), "closed", (0, 26), "center"),
-    ("Gemini 3.8 Flash", *api("Gemini 3.8 Flash", "google/gemini-3.8-flash"), "closed", (0, 26), "center"),
+    ("GPT-6.3 Astra", *api("GPT-6.3 Astra", "openai/gpt-6.3-astra"), "closed", (24, 0), "left"),
+    ("Gemini 4 Argon", *api("Gemini 4 Argon", "google/gemini-4-argon"), "closed", (-50, 26), "center"),
+    ("Gemini 4 Hydrogen", *api("Gemini 4 Hydrogen", "google/gemini-4-hydrogen"), "closed", (10, -26), "center"),
+    ("Gemini Robotics ER 2", *api("Gemini Robotics ER 2", "google/gemini-robotics-er-2-preview"), "closed", (30, -26), "center"),
+    ("Gemini 3.8 Flash", *api("Gemini 3.8 Flash", "google/gemini-3.8-flash"), "closed", (-50, 26), "center"),
     ("Kimi K3.1 Pro", *api("Kimi K3.1 Pro", "moonshotai/kimi-k3.1-pro"), "open", (0, -26), "center"),
     ("Qwen4-35B-A3B", BEST["Qwen4-35B-A3B"]["pooled_f1_iou75"], qwen_usd_h, "open", (24, 0), "left"),
     ("GLM-5.3-Flash", *api("GLM-5.3-Flash", "z-ai/glm-5.3-flash"), "open", (0, -26), "center"),
-    ("Qwen3.8-27B", *api("Qwen3.8-27B", "qwen/qwen3.8-27b"), "open", (0, -26), "center"),
+    ("Qwen3.8-27B", *api("Qwen3.8-27B", "qwen/qwen3.8-27b"), "open", (-24, 0), "right"),
 ]
 
 
@@ -116,7 +120,7 @@ def draw(theme: str, title: str) -> Path:
              "Each model on its better input (contact sheets or native video).", fontsize=13, color=t["ink2"],
              ha="left", fontfamily=SANS)
     fig.text(0.06, 0.02,
-             "Score: pooled segment F1 (the dataset card's metric). Cost: API models at the provider's billed price;\n"
+             "Score: pooled segment F1 (the dataset card's metric). Cost: API models at the provider's standard price;\n"
              "Qwen4-35B-A3B self-hosted, at the GPU compute cost of the measured run.",
              fontsize=9.5, color=t["ink2"], ha="left", fontfamily=MONO, linespacing=1.6)
     plt.subplots_adjust(left=0.085, right=0.965, top=0.83, bottom=0.25)

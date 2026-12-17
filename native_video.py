@@ -3,6 +3,7 @@ video with a short segmentation prompt, to any OpenAI-compatible endpoint.
 
 - API models (OpenRouter, the default endpoint): temperature 0.1, provider-default reasoning, 32,768
   output tokens, as for the contact-sheet runs (wgo_api.py). Billed cost goes to costs.json.
+- GPT-6.3 Astra takes no raw video: the same MP4 goes through OpenAI's video_read tool (direct.py).
 - Self-hosted Qwen models (vLLM with `--limit-mm-per-prompt '{"video":1,"image":0}'
   --max-model-len 32768`): point API_BASE at the server; temperature 0 and thinking off.
 
@@ -85,6 +86,8 @@ def main() -> None:
     f = OUT / f"{name}.json"
     answers = json.loads(f.read_text()) if f.exists() else {}
     todo = [r for r in rows if str(answers.get(r["id"], "ERROR")).startswith(("ERROR", "EMPTY"))]
+    only = set(filter(None, os.environ.get("EPISODES", "").split(",")))  # a trial on a few episode ids
+    todo = [r for r in todo if not only or r["id"] in only]
 
     def one(r: dict) -> None:
         url = "data:video/mp4;base64," + base64.b64encode(encode(r["video"])).decode()

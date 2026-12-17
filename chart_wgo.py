@@ -28,6 +28,10 @@ def f1(name: str) -> float:
 NOTES = {  # name -> weights and size
     "Gemini 4 Carbon": ("closed", "closed weights"),
     "Gemini 3.8 Flash": ("closed", "closed weights"),
+    "GPT-6.3 Astra": ("closed", "closed weights"),
+    "Gemini 4 Argon": ("closed", "closed weights"),
+    "Gemini 4 Hydrogen": ("closed", "closed weights"),
+    "Gemini Robotics ER 2": ("closed", "closed weights"),
     "Kimi K3.1 Pro": ("open", "open · 2.8T total, 104B active"),
     "Qwen4-35B-A3B": ("open", "open · 35B total, 3B active"),
     "GLM-5.3-Flash": ("open", "open · 320B total, 18B active"),
@@ -57,7 +61,7 @@ MONO = font("Menlo", "DejaVu Sans Mono")
 
 def draw(theme: str, title: str) -> Path:
     t = THEMES[theme]
-    fig, ax = plt.subplots(figsize=(12, 7.4), dpi=200)
+    fig, ax = plt.subplots(figsize=(12, 9.6), dpi=200)
     fig.patch.set_facecolor(t["bg"])
     ax.set_facecolor(t["bg"])
 
@@ -70,6 +74,9 @@ def draw(theme: str, title: str) -> Path:
             on, alt = ("sheets", "video") if inp == "contact sheets" else ("video", "sheets")
             ax.text(v * 100 + 7.6, y, f"on {on} · {alt} {other * 100:.1f}", va="center", ha="left", fontsize=11,
                     color=t["ink2"], fontfamily=MONO)
+        elif kind != "base":
+            ax.text(v * 100 + 7.6, y, f"on {SHORT[inp]} only", va="center", ha="left", fontsize=11, color=t["ink2"],
+                    fontfamily=MONO)
         ax.text(-1.2, y + 0.13, name, va="center", ha="right", fontsize=15, color=t["ink"], fontweight="bold",
                 fontfamily=SANS)
         ax.text(-1.2, y - 0.22, note, va="center", ha="right", fontsize=11, color=t["ink2"], fontfamily=SANS)
@@ -94,8 +101,8 @@ def draw(theme: str, title: str) -> Path:
         ax.text(x + 0.015, 0.06, text, transform=ax.transAxes, va="center", ha="left", fontsize=11,
                 color=t["ink2"], fontfamily=SANS)
 
-    fig.text(0.04, 0.935, title, fontsize=24, fontweight="bold", color=t["ink"], ha="left", fontfamily=SANS)
-    fig.text(0.04, 0.855, "Segment F1 at IoU ≥ 0.75, WGO-Bench, all 100 episodes (robot and egocentric video).\n"
+    fig.text(0.04, 0.95, title, fontsize=24, fontweight="bold", color=t["ink"], ha="left", fontfamily=SANS)
+    fig.text(0.04, 0.888, "Segment F1 at IoU ≥ 0.75, WGO-Bench, all 100 episodes (robot and egocentric video).\n"
              "Each model on its better input, Macrodata's contact sheets or native video at 2 fps; the other input in grey.", fontsize=12, color=t["ink2"], ha="left",
              linespacing=1.5,
              fontfamily=SANS)
@@ -103,7 +110,7 @@ def draw(theme: str, title: str) -> Path:
              "Sheets: Macrodata's contact sheets and default prompt. Video: the whole episode at 2 fps, a short prompt.\n"
              "Qwen4-35B-A3B and Qwen3.5-9B self-hosted; the others through an API provider.",
              fontsize=9.5, color=t["ink2"], ha="left", fontfamily=MONO, linespacing=1.6)
-    plt.subplots_adjust(left=0.26, right=0.96, top=0.83, bottom=0.15)
+    plt.subplots_adjust(left=0.26, right=0.96, top=0.87, bottom=0.115)
     out = HERE / "charts" / f"wgo_bars_{theme}.png"
     fig.savefig(out, facecolor=t["bg"])
     plt.close(fig)

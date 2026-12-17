@@ -10,7 +10,10 @@ only (WGO-Bench, CC BY-NC-SA, evaluation). Answers are cached per model, so a re
         python wgo_api.py google/gemini-4-carbon moonshotai/kimi-k3.1-pro
 
 COST_PROBE=10 reruns every tenth episode without touching the cache and writes OpenRouter's billed
-cost per video hour to costs.json. score.py computes every reported number from answers/.
+cost per video hour to costs.json. EPISODES=id,id runs only those episodes (a trial; their answers
+are kept). SERVICE_TIER=flex asks OpenRouter for its half-price tier; costs.json then keeps the
+standard-price cost next to the billed one, so models stay comparable. score.py computes every
+reported number from answers/.
 """
 
 import base64
@@ -27,6 +30,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 os.environ.setdefault("WORK", tempfile.mkdtemp())  # wgo_bench makes its results dir on import
 sys.path.insert(0, str(HERE))
+import direct  # noqa: E402
 import wgo_bench as wb  # noqa: E402
 
 BASE = os.environ.get("API_BASE", "https://openrouter.ai/api/v1")
@@ -42,9 +46,14 @@ USAGE: list[dict] = []  # one entry per answered request: model, episode, tokens
 
 
 def ask(model: str, parts: list, schema: bool = True, ep: str = "", extra: dict | None = None) -> str:
+    if direct.handles(model, parts):  # not on OpenRouter, or not with this input
+        return direct.ask(model, parts, wb.SHEET_SCHEMA if schema else None, float(os.environ.get("TEMPERATURE", 0.1)),
+                          int(os.environ.get("MAX_TOKENS", 8192)), ep, USAGE)
     body = {"model": model, "messages": [{"role": "user", "content": parts}],
             "temperature": float(os.environ.get("TEMPERATURE", 0.1)),
             "max_tokens": int(os.environ.get("MAX_TOKENS", 8192)), "usage": {"include": True}, **(extra or {})}
+    if os.environ.get("SERVICE_TIER"):
+        body["service_tier"] = os.environ["SERVICE_TIER"]
     if schema:
         body["response_format"] = {"type": "json_schema",
                                    "json_schema": {"name": "result", "strict": True, "schema": wb.SHEET_SCHEMA}}
@@ -59,13 +68,17 @@ def ask(model: str, parts: list, schema: bool = True, ep: str = "", extra: dict 
                 code = (d["error"].get("metadata") or {}).get("provider_code") or d["error"].get("code")
                 return f"BLOCKED {code}"
             u = d.get("usage") or {}
-            USAGE.append({"model": model, "id": ep, "cost": u.get("cost"), "prompt_tokens": u.get("prompt_tokens"),
+            flex = {"billed": u.get("cost"), "service_tier": "flex"} if d.get("service_tier") == "flex" else {}
+            USAGE.append({"model": model, "id": ep, "cost": (u.get("cost") or 0) * 2 if flex else u.get("cost"),
+                          **flex, "prompt_tokens": u.get("prompt_tokens"),
                           "completion_tokens": u.get("completion_tokens"),
                           "reasoning_tokens": (u.get("completion_tokens_details") or {}).get("reasoning_tokens")})
             ch = (d.get("choices") or [{}])[0]
             return (ch.get("message") or {}).get("content") or f"EMPTY {ch.get('finish_reason')}"
         except urllib.error.HTTPError as e:
             err = f"ERROR HTTP {e.code}: {e.read().decode()[:300]}"
+            if e.code == 403 and "PROHIBITED_CONTENT" in err:  # the same block, returned as HTTP 403 since Dec 2026
+                return "BLOCKED PROHIBITED_CONTENT"
             if e.code == 400 and schema:  # provider without JSON-schema support: plain prompt, same parser
                 return ask(model, parts, schema=False, ep=ep)
             if e.code in (401, 402, 403, 404):
@@ -101,8 +114,7 @@ def log_usage(model: str, rows: list[dict]) -> None:
     allc = json.loads(f.read_text()) if f.exists() else {}
     costs = allc.setdefault(SECTION, {})
     if not os.environ.get("COST_PROBE") and model in costs:  # a retry adds to the full run's record
-        retried = {u["id"] for u in mine}
-        mine = [u for u in costs[model]["requests"] if u["id"] not in retried] + mine
+        mine = costs[model]["requests"] + mine  # every billed request counts, retries included
     ids = {u["id"] for u in mine}
     secs = sum(float(av.open(io.BytesIO(r["video"])).duration) / 1e6 for r in rows if r["id"] in ids)
     usd = sum(u["cost"] or 0 for u in mine)
@@ -118,7 +130,7 @@ def main() -> None:
     import pyarrow.parquet as pq
     from huggingface_hub import hf_hub_download
 
-    if not KEY:
+    if not KEY and any(not direct.handles(m, []) for m in sys.argv[1:]):
         raise SystemExit("set OPENROUTER_API_KEY (or API_BASE and API_KEY)")
     rows = pq.read_table(hf_hub_download("macrodata/WGO-Bench", "data/annotations.parquet", repo_type="dataset"),
                          columns=["id", "video", "instruction", "segments"]).to_pylist()
@@ -128,7 +140,8 @@ def main() -> None:
             src[r["id"]] = "robointer"
     OUT.mkdir(parents=True, exist_ok=True)
     probe = int(os.environ.get("COST_PROBE", 0))  # >0: rerun every (100/N)th episode for cost only
-    sample = rows[:: max(1, len(rows) // probe)] if probe else rows
+    only = set(filter(None, os.environ.get("EPISODES", "").split(",")))  # a trial on a few episode ids
+    sample = rows[:: max(1, len(rows) // probe)] if probe else [r for r in rows if not only or r["id"] in only]
     summary = json.loads((OUT / "summary.json").read_text()) if (OUT / "summary.json").exists() else {}
     for model in sys.argv[1:]:
         f = OUT / (model.replace("/", "__") + ".json")
@@ -156,7 +169,7 @@ def main() -> None:
             print(model, r["id"], cache[r["id"]][:80].replace("\n", " "), flush=True)
 
         with ThreadPoolExecutor(AT_ONCE) as pool:
-            list(pool.map(one, sample if probe else rows))
+            list(pool.map(one, sample))
         if USAGE:
             log_usage(model, sample if probe else rows)
         if probe:

@@ -33,6 +33,10 @@ MODELS = {  # name shown -> (answers file in answers/<input>/, weights)
     "GLM-5.3-Flash": ("z-ai__glm-5.3-flash.json", "open"),
     "Qwen3.8-27B": ("qwen__qwen3.8-27b.json", "open"),
     "Qwen3.5-9B": ("selfhosted__qwen3.5-9b.json", "open"),
+    "GPT-6.3 Astra": ("openai__gpt-6.3-astra.json", "closed"),
+    "Gemini 4 Argon": ("google__gemini-4-argon.json", "closed"),
+    "Gemini 4 Hydrogen": ("google__gemini-4-hydrogen.json", "closed"),
+    "Gemini Robotics ER 2": ("google__gemini-robotics-er-2-preview.json", "closed"),
 }
 INPUTS = {"contact sheets": "contact-sheets", "native video": "native-video"}
 RUNS = {  # "name" for contact sheets, "name (native video)" -> (answers path, weights, input, model)
