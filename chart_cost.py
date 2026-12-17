@@ -42,15 +42,15 @@ THEMES = {  # dataviz reference palette, slots 1-2 (blue, orange) and chrome; bo
 # name, score, $/video h, kind, label offset (dx, dy) in points from the dot, horizontal alignment
 POINTS = [
     ("Gemini 4 Carbon", *api("Gemini 4 Carbon", "google/gemini-4-carbon"), "closed", (0, 26), "center"),
-    ("GPT-6.3 Astra", *api("GPT-6.3 Astra", "openai/gpt-6.3-astra"), "closed", (24, 0), "left"),
-    ("Gemini 4 Argon", *api("Gemini 4 Argon", "google/gemini-4-argon"), "closed", (-50, 26), "center"),
-    ("Gemini 4 Hydrogen", *api("Gemini 4 Hydrogen", "google/gemini-4-hydrogen"), "closed", (10, -26), "center"),
-    ("Gemini Robotics ER 2", *api("Gemini Robotics ER 2", "google/gemini-robotics-er-2-preview"), "closed", (30, -26), "center"),
-    ("Gemini 3.8 Flash", *api("Gemini 3.8 Flash", "google/gemini-3.8-flash"), "closed", (-50, 26), "center"),
+    ("GPT-6.3 Astra", *api("GPT-6.3 Astra", "openai/gpt-6.3-astra"), "closed", (24, 10), "left"),
+    ("Gemini 4 Argon", *api("Gemini 4 Argon", "google/gemini-4-argon"), "closed", (-24, 16), "right"),
+    ("Gemini 4 Hydrogen", *api("Gemini 4 Hydrogen", "google/gemini-4-hydrogen"), "closed", (24, -12), "left"),
+    ("Gemini Robotics ER 2", *api("Gemini Robotics ER 2", "google/gemini-robotics-er-2-preview"), "closed", (24, -14), "left"),
+    ("Gemini 3.8 Flash", *api("Gemini 3.8 Flash", "google/gemini-3.8-flash"), "closed", (-24, 22), "right"),
     ("Kimi K3.1 Pro", *api("Kimi K3.1 Pro", "moonshotai/kimi-k3.1-pro"), "open", (0, -26), "center"),
     ("Qwen4-35B-A3B", BEST["Qwen4-35B-A3B"]["pooled_f1_iou75"], qwen_usd_h, "open", (24, 0), "left"),
     ("GLM-5.3-Flash", *api("GLM-5.3-Flash", "z-ai/glm-5.3-flash"), "open", (0, -26), "center"),
-    ("Qwen3.8-27B", *api("Qwen3.8-27B", "qwen/qwen3.8-27b"), "open", (-24, 0), "right"),
+    ("Qwen3.8-27B", *api("Qwen3.8-27B", "qwen/qwen3.8-27b"), "open", (0, -26), "center"),
 ]
 
 
@@ -59,17 +59,19 @@ def font(*names: str) -> str:
     return next((n for n in names if n in have), "DejaVu Sans")
 
 
-SANS = font("Helvetica Neue", "Helvetica", "Arial")
+SANS = font("Helvetica Neue", "Helvetica", "Arial", "Inter")
 MONO = font("Menlo", "DejaVu Sans Mono")
 
 
 def label(ax, t: dict, name: str, value: str, xy: tuple, dx: float, dy: float, ha: str) -> None:
     """Bold name and a monospace value line, stacked above/below the dot (dy) or beside it (dx)."""
-    if dy:
+    if dy and ha == "center":
         va = "bottom" if dy > 0 else "top"
         name_dy, val_dy = (dy + 18, dy) if dy > 0 else (dy, dy - 22)
     else:
         va, name_dy, val_dy = None, 4, -4
+        if dx and ha != "center" and dy:  # beside the dot, nudged up or down
+            va, name_dy, val_dy = None, dy + 4, dy - 4
     ax.annotate(name, xy, xytext=(dx, name_dy), textcoords="offset points", ha=ha, va=va or "bottom",
                 fontsize=15, color=t["ink"], fontweight="bold", fontfamily=SANS)
     ax.annotate(value, xy, xytext=(dx, val_dy), textcoords="offset points", ha=ha, va=va or "top",
@@ -116,8 +118,8 @@ def draw(theme: str, title: str) -> Path:
                 color=t["ink2"], fontfamily=SANS)
 
     fig.text(0.06, 0.935, title, fontsize=24, fontweight="bold", color=t["ink"], ha="left", fontfamily=SANS)
-    fig.text(0.06, 0.885, "WGO-Bench, all 100 episodes (1.24 h of robot and egocentric video). "
-             "Each model on its better input (contact sheets or native video).", fontsize=13, color=t["ink2"],
+    fig.text(0.06, 0.885, "WGO-Bench, 100 robot and egocentric videos (1.24 h). "
+             "Each model on its better input: frame grids or native video.", fontsize=13, color=t["ink2"],
              ha="left", fontfamily=SANS)
     fig.text(0.06, 0.02,
              "Score: pooled segment F1 (the dataset card's metric). Cost: API models at the provider's standard price;\n"
@@ -131,6 +133,6 @@ def draw(theme: str, title: str) -> Path:
 
 
 if __name__ == "__main__":
-    title = sys.argv[1] if len(sys.argv) > 1 else "WGO-Bench: score against cost"
+    title = sys.argv[1] if len(sys.argv) > 1 else "Score vs cost: 11 models on robot video labeling"
     print(draw("dark", title))
     print(f"qwen4 ${qwen_usd_h:.3f}/video h")
